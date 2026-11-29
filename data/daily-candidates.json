@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T22:48:50.030Z",
+  "generatedAt": "2026-11-29T14:18:17.047Z",
   "records": [
     {
       "id": "564700",
@@ -2435,7 +2435,7 @@
       "bookmakerUpdatedAt": "2026-11-26T15:20:31Z",
       "eventId": "f45e9062c2f755b977c98d496c22697b",
       "selectedAt": "2026-11-26T15:21:22.752Z",
-      "result": null,
+      "result": "D",
       "latestComparableQuote": {
         "odds": 4.41,
         "quotedAt": "2026-11-28T22:48:49.459Z",
@@ -2541,9 +2541,9 @@
       "selectedAt": "2026-11-28T00:32:49.636Z",
       "result": null,
       "latestComparableQuote": {
-        "odds": 2.36,
-        "quotedAt": "2026-11-28T22:48:49.459Z",
-        "bookmakerUpdatedAt": "2026-11-28T22:47:30Z"
+        "odds": 2.32,
+        "quotedAt": "2026-11-29T14:18:16.555Z",
+        "bookmakerUpdatedAt": "2026-11-29T14:17:56Z"
       }
     },
     {
@@ -2567,9 +2567,9 @@
       "selectedAt": "2026-11-28T00:32:49.636Z",
       "result": null,
       "latestComparableQuote": {
-        "odds": 1.93,
-        "quotedAt": "2026-11-28T22:48:49.459Z",
-        "bookmakerUpdatedAt": "2026-11-28T22:47:30Z"
+        "odds": 1.96,
+        "quotedAt": "2026-11-29T14:18:16.555Z",
+        "bookmakerUpdatedAt": "2026-11-29T14:17:56Z"
       }
     },
     {
@@ -2591,7 +2591,12 @@
       "bookmakerUpdatedAt": "2026-11-28T22:47:41Z",
       "eventId": "c7aff6bfea3ca1c4b177694977831b85",
       "selectedAt": "2026-11-28T22:48:50.030Z",
-      "result": null
+      "result": null,
+      "latestComparableQuote": {
+        "odds": 1.69,
+        "quotedAt": "2026-11-29T14:18:16.555Z",
+        "bookmakerUpdatedAt": "2026-11-29T14:18:10Z"
+      }
     }
   ]
 }
