@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T16:58:36.289Z",
+  "generatedAt": "2026-12-01T07:45:16.212Z",
   "records": [
     {
       "id": "564700",
@@ -2539,7 +2539,7 @@
       "bookmakerUpdatedAt": "2026-11-28T00:31:28Z",
       "eventId": "f1d2a6064d1452074570bbc656d36a20",
       "selectedAt": "2026-11-28T00:32:49.636Z",
-      "result": null,
+      "result": "Over",
       "latestComparableQuote": {
         "odds": 2.65,
         "quotedAt": "2026-11-30T16:58:35.509Z",
@@ -2565,7 +2565,7 @@
       "bookmakerUpdatedAt": "2026-11-28T00:31:28Z",
       "eventId": "3d57da6bdb20b65145bc2479ee5f2ae7",
       "selectedAt": "2026-11-28T00:32:49.636Z",
-      "result": null,
+      "result": "Under",
       "latestComparableQuote": {
         "odds": 1.96,
         "quotedAt": "2026-11-30T16:58:35.509Z",
@@ -2593,9 +2593,9 @@
       "selectedAt": "2026-11-28T22:48:50.030Z",
       "result": null,
       "latestComparableQuote": {
-        "odds": 1.69,
-        "quotedAt": "2026-11-30T16:58:35.509Z",
-        "bookmakerUpdatedAt": "2026-11-30T16:58:34Z"
+        "odds": 1.71,
+        "quotedAt": "2026-12-01T07:45:15.559Z",
+        "bookmakerUpdatedAt": "2026-12-01T07:45:07Z"
       }
     },
     {
@@ -2619,9 +2619,9 @@
       "selectedAt": "2026-11-29T23:09:51.750Z",
       "result": null,
       "latestComparableQuote": {
-        "odds": 4.02,
-        "quotedAt": "2026-11-30T16:58:35.509Z",
-        "bookmakerUpdatedAt": "2026-11-30T16:58:34Z"
+        "odds": 3.97,
+        "quotedAt": "2026-12-01T07:45:15.559Z",
+        "bookmakerUpdatedAt": "2026-12-01T07:45:07Z"
       }
     },
     {
@@ -2646,8 +2646,8 @@
       "result": null,
       "latestComparableQuote": {
         "odds": 3.76,
-        "quotedAt": "2026-11-30T16:58:35.509Z",
-        "bookmakerUpdatedAt": "2026-11-30T16:56:21Z"
+        "quotedAt": "2026-12-01T07:45:15.559Z",
+        "bookmakerUpdatedAt": "2026-12-01T07:44:52Z"
       }
     },
     {
@@ -2671,9 +2671,9 @@
       "selectedAt": "2026-11-29T23:09:51.750Z",
       "result": null,
       "latestComparableQuote": {
-        "odds": 2.51,
-        "quotedAt": "2026-11-30T16:58:35.509Z",
-        "bookmakerUpdatedAt": "2026-11-30T16:58:34Z"
+        "odds": 2.43,
+        "quotedAt": "2026-12-01T07:45:15.559Z",
+        "bookmakerUpdatedAt": "2026-12-01T07:45:07Z"
       }
     },
     {
@@ -2698,8 +2698,8 @@
       "result": null,
       "latestComparableQuote": {
         "odds": 3.87,
-        "quotedAt": "2026-11-30T16:58:35.509Z",
-        "bookmakerUpdatedAt": "2026-11-30T16:58:34Z"
+        "quotedAt": "2026-12-01T07:45:15.559Z",
+        "bookmakerUpdatedAt": "2026-12-01T07:45:07Z"
       }
     },
     {
@@ -2724,9 +2724,30 @@
       "result": null,
       "latestComparableQuote": {
         "odds": 2.13,
-        "quotedAt": "2026-11-30T16:58:35.509Z",
-        "bookmakerUpdatedAt": "2026-11-30T16:58:34Z"
+        "quotedAt": "2026-12-01T07:45:15.559Z",
+        "bookmakerUpdatedAt": "2026-12-01T07:45:07Z"
       }
+    },
+    {
+      "id": "560662",
+      "league": "Premier League · API",
+      "home": "Tottenham Hotspur FC",
+      "away": "Fulham FC",
+      "kickoffUtc": "2026-12-03T20:00:00Z",
+      "day": "2026-12-03",
+      "market": "h2h",
+      "pick": "A",
+      "label": "2",
+      "odds": 4.74,
+      "probability": 0.3288791452150932,
+      "ev": 0.5588871483195419,
+      "predictedAt": "2026-11-19T23:35:57.989Z",
+      "quotedAt": "2026-12-01T07:45:15.559Z",
+      "bookmaker": "betsson",
+      "bookmakerUpdatedAt": "2026-12-01T07:45:07Z",
+      "eventId": "0c1ccc010b185ada698661a21316696c",
+      "selectedAt": "2026-12-01T07:45:16.212Z",
+      "result": null
     }
   ]
 }

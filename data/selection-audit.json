@@ -1,32 +1,32 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T16:58:36.289Z",
+  "generatedAt": "2026-12-01T07:45:16.212Z",
   "minimumSettled": 100,
   "overall": {
-    "locked": 105,
+    "locked": 106,
     "voided": 1,
-    "settled": 96,
-    "open": 8,
-    "profitUnits": -26.370000000000005,
-    "roi": -0.27468750000000003,
+    "settled": 98,
+    "open": 7,
+    "profitUnits": -26.410000000000004,
+    "roi": -0.26948979591836736,
     "interval95": [
-      -0.5314583333333331,
-      -0.00979166666666667
+      -0.5177551020408163,
+      -0.003979591836734718
     ],
     "marketMovement": {
-      "started": 96,
-      "compared": 95,
+      "started": 98,
+      "compared": 97,
       "favorable": 39,
-      "average": -0.010388809188316032
+      "average": -0.011458403863678511
     },
     "status": "collecting"
   },
   "byMarket": {
     "h2h": {
-      "locked": 56,
+      "locked": 57,
       "voided": 1,
       "settled": 53,
-      "open": 2,
+      "open": 3,
       "profitUnits": -22.1,
       "roi": -0.4169811320754717,
       "interval95": [
@@ -44,19 +44,19 @@
     "goals": {
       "locked": 49,
       "voided": 0,
-      "settled": 43,
-      "open": 6,
-      "profitUnits": -4.27,
-      "roi": -0.09930232558139535,
+      "settled": 45,
+      "open": 4,
+      "profitUnits": -4.31,
+      "roi": -0.09577777777777777,
       "interval95": [
-        -0.45790697674418607,
-        0.27232558139534885
+        -0.4291111111111111,
+        0.264
       ],
       "marketMovement": {
-        "started": 43,
-        "compared": 42,
+        "started": 45,
+        "compared": 44,
         "favorable": 15,
-        "average": -0.014937351718052258
+        "average": -0.017088569864658804
       },
       "status": "collecting"
     }
