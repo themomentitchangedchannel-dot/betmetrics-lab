@@ -1,32 +1,32 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T14:27:22.337Z",
+  "generatedAt": "2026-12-03T18:50:34.887Z",
   "minimumSettled": 100,
   "overall": {
-    "locked": 109,
+    "locked": 117,
     "voided": 1,
-    "settled": 99,
-    "open": 9,
-    "profitUnits": -27.410000000000004,
-    "roi": -0.27686868686868693,
+    "settled": 100,
+    "open": 16,
+    "profitUnits": -28.410000000000004,
+    "roi": -0.2841,
     "interval95": [
-      -0.514040404040404,
-      -0.02828282828282829
+      -0.5188999999999999,
+      -0.024400000000000022
     ],
     "marketMovement": {
-      "started": 99,
-      "compared": 98,
-      "favorable": 39,
-      "average": -0.011460827359281266
+      "started": 104,
+      "compared": 103,
+      "favorable": 42,
+      "average": -0.009007694900623612
     },
-    "status": "collecting"
+    "status": "negative"
   },
   "byMarket": {
     "h2h": {
-      "locked": 58,
+      "locked": 60,
       "voided": 1,
       "settled": 53,
-      "open": 4,
+      "open": 6,
       "profitUnits": -22.1,
       "roi": -0.4169811320754717,
       "interval95": [
@@ -34,29 +34,29 @@
         -0.019622641509433953
       ],
       "marketMovement": {
-        "started": 53,
-        "compared": 53,
+        "started": 55,
+        "compared": 55,
         "favorable": 24,
-        "average": -0.006784303787392985
+        "average": -0.007823737954009723
       },
       "status": "collecting"
     },
     "goals": {
-      "locked": 51,
+      "locked": 57,
       "voided": 0,
-      "settled": 46,
-      "open": 5,
-      "profitUnits": -5.31,
-      "roi": -0.11543478260869565,
+      "settled": 47,
+      "open": 10,
+      "profitUnits": -6.31,
+      "roi": -0.13425531914893615,
       "interval95": [
-        -0.4243478260869564,
-        0.24434782608695652
+        -0.4497872340425531,
+        0.20446808510638298
       ],
       "marketMovement": {
-        "started": 46,
-        "compared": 45,
-        "favorable": 15,
-        "average": -0.01696873289950524
+        "started": 49,
+        "compared": 48,
+        "favorable": 18,
+        "average": -0.010364312235285366
       },
       "status": "collecting"
     }
