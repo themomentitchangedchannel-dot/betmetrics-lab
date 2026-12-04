@@ -1,23 +1,23 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T18:50:34.887Z",
+  "generatedAt": "2026-12-04T14:01:38.373Z",
   "minimumSettled": 100,
   "overall": {
     "locked": 117,
     "voided": 1,
-    "settled": 100,
-    "open": 16,
-    "profitUnits": -28.410000000000004,
-    "roi": -0.2841,
+    "settled": 105,
+    "open": 11,
+    "profitUnits": -33.410000000000004,
+    "roi": -0.31819047619047625,
     "interval95": [
-      -0.5188999999999999,
-      -0.024400000000000022
+      -0.5488571428571429,
+      -0.06942857142857142
     ],
     "marketMovement": {
-      "started": 104,
-      "compared": 103,
-      "favorable": 42,
-      "average": -0.009007694900623612
+      "started": 105,
+      "compared": 104,
+      "favorable": 43,
+      "average": -0.008839249389099612
     },
     "status": "negative"
   },
@@ -25,32 +25,32 @@
     "h2h": {
       "locked": 60,
       "voided": 1,
-      "settled": 53,
-      "open": 6,
-      "profitUnits": -22.1,
-      "roi": -0.4169811320754717,
+      "settled": 56,
+      "open": 3,
+      "profitUnits": -25.1,
+      "roi": -0.44821428571428573,
       "interval95": [
-        -0.7388679245283019,
-        -0.019622641509433953
+        -0.765,
+        -0.08964285714285714
       ],
       "marketMovement": {
-        "started": 55,
-        "compared": 55,
-        "favorable": 24,
-        "average": -0.007823737954009723
+        "started": 56,
+        "compared": 56,
+        "favorable": 25,
+        "average": -0.007532052663797542
       },
       "status": "collecting"
     },
     "goals": {
       "locked": 57,
       "voided": 0,
-      "settled": 47,
-      "open": 10,
-      "profitUnits": -6.31,
-      "roi": -0.13425531914893615,
+      "settled": 49,
+      "open": 8,
+      "profitUnits": -8.309999999999999,
+      "roi": -0.16959183673469386,
       "interval95": [
-        -0.4497872340425531,
-        0.20446808510638298
+        -0.4775510204081632,
+        0.16693877551020403
       ],
       "marketMovement": {
         "started": 49,
