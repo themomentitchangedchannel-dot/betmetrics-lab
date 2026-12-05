@@ -1,23 +1,23 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T14:25:20.185Z",
+  "generatedAt": "2026-12-05T23:16:27.167Z",
   "minimumSettled": 100,
   "overall": {
     "locked": 120,
     "voided": 1,
-    "settled": 106,
-    "open": 13,
-    "profitUnits": -32.2,
-    "roi": -0.3037735849056604,
+    "settled": 111,
+    "open": 8,
+    "profitUnits": -29.090000000000003,
+    "roi": -0.2620720720720721,
     "interval95": [
-      -0.5328301886792453,
-      -0.051603773584905685
+      -0.4892792792792792,
+      -0.021171171171171163
     ],
     "marketMovement": {
-      "started": 108,
-      "compared": 107,
-      "favorable": 45,
-      "average": -0.007922716486086634
+      "started": 111,
+      "compared": 110,
+      "favorable": 48,
+      "average": -0.00400485176649364
     },
     "status": "negative"
   },
@@ -25,13 +25,13 @@
     "h2h": {
       "locked": 62,
       "voided": 1,
-      "settled": 56,
-      "open": 5,
-      "profitUnits": -25.1,
-      "roi": -0.44821428571428573,
+      "settled": 57,
+      "open": 4,
+      "profitUnits": -22.950000000000003,
+      "roi": -0.40263157894736845,
       "interval95": [
-        -0.765,
-        -0.08964285714285714
+        -0.7270175438596491,
+        -0.016491228070175484
       ],
       "marketMovement": {
         "started": 57,
@@ -44,19 +44,19 @@
     "goals": {
       "locked": 58,
       "voided": 0,
-      "settled": 50,
-      "open": 8,
-      "profitUnits": -7.099999999999999,
-      "roi": -0.142,
+      "settled": 54,
+      "open": 4,
+      "profitUnits": -6.139999999999999,
+      "roi": -0.11370370370370368,
       "interval95": [
-        -0.4514,
-        0.18080000000000002
+        -0.4153703703703704,
+        0.21944444444444441
       ],
       "marketMovement": {
-        "started": 51,
-        "compared": 50,
-        "favorable": 20,
-        "average": -0.007380989745873951
+        "started": 54,
+        "compared": 53,
+        "favorable": 23,
+        "average": 0.000719763818929659
       },
       "status": "collecting"
     }
