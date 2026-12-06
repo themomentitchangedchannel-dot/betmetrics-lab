@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T23:16:27.167Z",
+  "generatedAt": "2026-12-06T14:27:46.313Z",
   "minimumSettled": 100,
   "overall": {
     "locked": 120,
@@ -14,10 +14,10 @@
       -0.021171171171171163
     ],
     "marketMovement": {
-      "started": 111,
-      "compared": 110,
-      "favorable": 48,
-      "average": -0.00400485176649364
+      "started": 114,
+      "compared": 113,
+      "favorable": 50,
+      "average": -0.0033135954655724173
     },
     "status": "negative"
   },
@@ -34,10 +34,10 @@
         -0.016491228070175484
       ],
       "marketMovement": {
-        "started": 57,
-        "compared": 57,
-        "favorable": 25,
-        "average": -0.008397915381010044
+        "started": 58,
+        "compared": 58,
+        "favorable": 26,
+        "average": -0.007576991214535566
       },
       "status": "collecting"
     },
@@ -53,10 +53,10 @@
         0.21944444444444441
       ],
       "marketMovement": {
-        "started": 54,
-        "compared": 53,
-        "favorable": 23,
-        "average": 0.000719763818929659
+        "started": 56,
+        "compared": 55,
+        "favorable": 24,
+        "average": 0.0011823491424250805
       },
       "status": "collecting"
     }
