@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T05:42:04.608Z",
+  "generatedAt": "2026-12-09T02:39:54.290Z",
   "records": [
     {
       "id": "564700",
@@ -3117,6 +3117,48 @@
         "quotedAt": "2026-12-07T17:05:07.230Z",
         "bookmakerUpdatedAt": "2026-12-07T17:04:41Z"
       }
+    },
+    {
+      "id": "564783",
+      "league": "La Liga · API",
+      "home": "Elche CF",
+      "away": "Sevilla FC",
+      "kickoffUtc": "2026-12-11T20:00:00Z",
+      "day": "2026-12-11",
+      "market": "h2h",
+      "pick": "H",
+      "label": "1",
+      "odds": 3.65,
+      "probability": 0.4311570232398142,
+      "ev": 0.5737231348253218,
+      "predictedAt": "2026-11-28T00:32:48.522Z",
+      "quotedAt": "2026-12-09T02:39:53.662Z",
+      "bookmaker": "betsson",
+      "bookmakerUpdatedAt": "2026-12-09T02:39:20Z",
+      "eventId": "47bfe91f9fbf172b58a05ba2416f2f32",
+      "selectedAt": "2026-12-09T02:39:54.290Z",
+      "result": null
+    },
+    {
+      "id": "558491",
+      "league": "Serie A · API",
+      "home": "Udinese Calcio",
+      "away": "Frosinone Calcio",
+      "kickoffUtc": "2026-12-11T19:45:00Z",
+      "day": "2026-12-11",
+      "market": "goals",
+      "pick": "Under",
+      "label": "Manj 2,5",
+      "odds": 2.65,
+      "probability": 0.47252622561710245,
+      "ev": 0.25219449788532144,
+      "predictedAt": "2026-11-28T00:32:48.522Z",
+      "quotedAt": "2026-12-09T02:39:53.662Z",
+      "bookmaker": "betsson",
+      "bookmakerUpdatedAt": "2026-12-09T02:38:42Z",
+      "eventId": "1b63a3566be0565c98f62582f98a34e3",
+      "selectedAt": "2026-12-09T02:39:54.290Z",
+      "result": null
     }
   ]
 }
