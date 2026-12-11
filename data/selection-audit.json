@@ -1,62 +1,62 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T20:55:44.915Z",
+  "generatedAt": "2026-12-11T22:00:30.335Z",
   "minimumSettled": 100,
   "overall": {
-    "locked": 132,
+    "locked": 135,
     "voided": 1,
-    "settled": 119,
-    "open": 12,
-    "profitUnits": -29.670000000000005,
-    "roi": -0.24932773109243703,
+    "settled": 121,
+    "open": 13,
+    "profitUnits": -31.670000000000005,
+    "roi": -0.2617355371900827,
     "interval95": [
-      -0.47403361344537814,
-      -0.01252100840336134
+      -0.49049586776859483,
+      -0.025289256198347126
     ],
     "marketMovement": {
-      "started": 119,
-      "compared": 118,
-      "favorable": 53,
-      "average": -0.002633346548131664
+      "started": 121,
+      "compared": 120,
+      "favorable": 54,
+      "average": -0.003190910184845435
     },
     "status": "negative"
   },
   "byMarket": {
     "h2h": {
-      "locked": 70,
+      "locked": 71,
       "voided": 1,
-      "settled": 61,
+      "settled": 62,
       "open": 8,
-      "profitUnits": -22.180000000000003,
-      "roi": -0.3636065573770492,
+      "profitUnits": -23.180000000000003,
+      "roi": -0.3738709677419355,
       "interval95": [
-        -0.6968852459016394,
-        0.01918032786885248
+        -0.705967741935484,
+        0.005322580645161234
       ],
       "marketMovement": {
-        "started": 61,
-        "compared": 61,
+        "started": 62,
+        "compared": 62,
         "favorable": 28,
-        "average": -0.006103449562098287
+        "average": -0.007416297149806379
       },
       "status": "collecting"
     },
     "goals": {
-      "locked": 62,
+      "locked": 64,
       "voided": 0,
-      "settled": 58,
-      "open": 4,
-      "profitUnits": -7.489999999999998,
-      "roi": -0.12913793103448273,
+      "settled": 59,
+      "open": 5,
+      "profitUnits": -8.489999999999998,
+      "roi": -0.14389830508474574,
       "interval95": [
-        -0.4182758620689655,
-        0.18120689655172414
+        -0.4335593220338984,
+        0.1652542372881356
       ],
       "marketMovement": {
-        "started": 58,
-        "compared": 57,
-        "favorable": 25,
-        "average": 0.0010802724668150681
+        "started": 59,
+        "compared": 58,
+        "favorable": 26,
+        "average": 0.0013258827776990187
       },
       "status": "collecting"
     }
