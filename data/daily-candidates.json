@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T22:45:01.643Z",
+  "generatedAt": "2026-12-16T01:15:22.010Z",
   "records": [
     {
       "id": "564700",
@@ -3449,7 +3449,7 @@
       "bookmakerUpdatedAt": "2026-12-11T22:00:15Z",
       "eventId": "3687b7421ae896a7d4f204ac3a424207",
       "selectedAt": "2026-12-11T22:00:30.335Z",
-      "result": null,
+      "result": "H",
       "latestComparableQuote": {
         "odds": 4.46,
         "quotedAt": "2026-12-13T19:58:18.185Z",
@@ -3507,6 +3507,48 @@
         "quotedAt": "2026-12-13T19:58:18.185Z",
         "bookmakerUpdatedAt": "2026-12-13T19:58:18Z"
       }
+    },
+    {
+      "id": "558482",
+      "league": "Serie A · API",
+      "home": "Frosinone Calcio",
+      "away": "SS Lazio",
+      "kickoffUtc": "2026-12-18T17:30:00Z",
+      "day": "2026-12-18",
+      "market": "goals",
+      "pick": "Under",
+      "label": "Manj 2,5",
+      "odds": 3.2,
+      "probability": 0.580454682874787,
+      "ev": 0.8574549851993183,
+      "predictedAt": "2026-12-04T23:56:40.027Z",
+      "quotedAt": "2026-12-16T01:15:21.406Z",
+      "bookmaker": "betsson",
+      "bookmakerUpdatedAt": "2026-12-16T01:14:54Z",
+      "eventId": "a59c135ff20f24b122d68dc19653f8b5",
+      "selectedAt": "2026-12-16T01:15:22.010Z",
+      "result": null
+    },
+    {
+      "id": "558486",
+      "league": "Serie A · API",
+      "home": "US Lecce",
+      "away": "FC Internazionale Milano",
+      "kickoffUtc": "2026-12-18T19:45:00Z",
+      "day": "2026-12-18",
+      "market": "goals",
+      "pick": "Under",
+      "label": "Manj 2,5",
+      "odds": 3.07,
+      "probability": 0.4171849129875953,
+      "ev": 0.2807576828719176,
+      "predictedAt": "2026-12-04T23:56:40.027Z",
+      "quotedAt": "2026-12-16T01:15:21.406Z",
+      "bookmaker": "betsson",
+      "bookmakerUpdatedAt": "2026-12-16T01:14:54Z",
+      "eventId": "2d1953b6e59e78fc4fa48b33501f0ed4",
+      "selectedAt": "2026-12-16T01:15:22.010Z",
+      "result": null
     }
   ]
 }
