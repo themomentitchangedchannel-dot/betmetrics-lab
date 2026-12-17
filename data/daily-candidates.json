@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T23:26:43.011Z",
+  "generatedAt": "2026-12-17T11:43:29.756Z",
   "records": [
     {
       "id": "564700",
@@ -3530,8 +3530,8 @@
       "result": null,
       "latestComparableQuote": {
         "odds": 3.2,
-        "quotedAt": "2026-12-16T23:26:42.642Z",
-        "bookmakerUpdatedAt": "2026-12-16T23:26:36Z"
+        "quotedAt": "2026-12-17T11:43:29.017Z",
+        "bookmakerUpdatedAt": "2026-12-17T11:41:31Z"
       }
     },
     {
@@ -3556,8 +3556,8 @@
       "result": null,
       "latestComparableQuote": {
         "odds": 3.07,
-        "quotedAt": "2026-12-16T23:26:42.642Z",
-        "bookmakerUpdatedAt": "2026-12-16T23:26:36Z"
+        "quotedAt": "2026-12-17T11:43:29.017Z",
+        "bookmakerUpdatedAt": "2026-12-17T11:41:31Z"
       }
     },
     {
@@ -3582,8 +3582,8 @@
       "result": null,
       "latestComparableQuote": {
         "odds": 3.03,
-        "quotedAt": "2026-12-16T23:26:42.642Z",
-        "bookmakerUpdatedAt": "2026-12-16T23:26:10Z"
+        "quotedAt": "2026-12-17T11:43:29.017Z",
+        "bookmakerUpdatedAt": "2026-12-17T11:43:24Z"
       }
     },
     {
@@ -3608,8 +3608,8 @@
       "result": null,
       "latestComparableQuote": {
         "odds": 2.51,
-        "quotedAt": "2026-12-16T23:26:42.642Z",
-        "bookmakerUpdatedAt": "2026-12-16T23:26:10Z"
+        "quotedAt": "2026-12-17T11:43:29.017Z",
+        "bookmakerUpdatedAt": "2026-12-17T11:43:24Z"
       }
     },
     {
@@ -3634,8 +3634,8 @@
       "result": null,
       "latestComparableQuote": {
         "odds": 2.36,
-        "quotedAt": "2026-12-16T23:26:42.642Z",
-        "bookmakerUpdatedAt": "2026-12-16T23:26:10Z"
+        "quotedAt": "2026-12-17T11:43:29.017Z",
+        "bookmakerUpdatedAt": "2026-12-17T11:43:24Z"
       }
     },
     {
@@ -3660,8 +3660,8 @@
       "result": null,
       "latestComparableQuote": {
         "odds": 4.35,
-        "quotedAt": "2026-12-16T23:26:42.642Z",
-        "bookmakerUpdatedAt": "2026-12-16T23:26:36Z"
+        "quotedAt": "2026-12-17T11:43:29.017Z",
+        "bookmakerUpdatedAt": "2026-12-17T11:41:31Z"
       }
     },
     {
@@ -3686,9 +3686,30 @@
       "result": null,
       "latestComparableQuote": {
         "odds": 2.79,
-        "quotedAt": "2026-12-16T23:26:42.642Z",
-        "bookmakerUpdatedAt": "2026-12-16T23:25:50Z"
+        "quotedAt": "2026-12-17T11:43:29.017Z",
+        "bookmakerUpdatedAt": "2026-12-17T11:43:25Z"
       }
+    },
+    {
+      "id": "558484",
+      "league": "Serie A · API",
+      "home": "ACF Fiorentina",
+      "away": "Bologna FC 1909",
+      "kickoffUtc": "2026-12-20T11:30:00Z",
+      "day": "2026-12-20",
+      "market": "h2h",
+      "pick": "A",
+      "label": "2",
+      "odds": 3.2,
+      "probability": 0.5089622256233463,
+      "ev": 0.6286791219947081,
+      "predictedAt": "2026-12-06T14:27:45.131Z",
+      "quotedAt": "2026-12-17T11:43:29.017Z",
+      "bookmaker": "betsson",
+      "bookmakerUpdatedAt": "2026-12-17T11:41:31Z",
+      "eventId": "14c4687a6704cdfd2e1fbec6e1830d9d",
+      "selectedAt": "2026-12-17T11:43:29.756Z",
+      "result": null
     }
   ]
 }
