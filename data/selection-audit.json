@@ -1,23 +1,23 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T10:48:50.002Z",
+  "generatedAt": "2026-12-19T20:17:52.591Z",
   "minimumSettled": 100,
   "overall": {
     "locked": 149,
     "voided": 1,
-    "settled": 136,
-    "open": 12,
-    "profitUnits": -38.26,
-    "roi": -0.2813235294117647,
+    "settled": 138,
+    "open": 10,
+    "profitUnits": -40.26,
+    "roi": -0.2917391304347826,
     "interval95": [
-      -0.49235294117647066,
-      -0.04911764705882352
+      -0.4912318840579711,
+      -0.07094202898550724
     ],
     "marketMovement": {
-      "started": 136,
-      "compared": 135,
-      "favorable": 58,
-      "average": -0.003755016337290433
+      "started": 141,
+      "compared": 140,
+      "favorable": 59,
+      "average": -0.0037916354973548377
     },
     "status": "negative"
   },
@@ -25,38 +25,38 @@
     "h2h": {
       "locked": 76,
       "voided": 1,
-      "settled": 70,
-      "open": 5,
-      "profitUnits": -26.480000000000004,
-      "roi": -0.37828571428571434,
+      "settled": 71,
+      "open": 4,
+      "profitUnits": -27.480000000000004,
+      "roi": -0.3870422535211268,
       "interval95": [
-        -0.6858571428571429,
-        -0.040428571428571446
+        -0.6908450704225352,
+        -0.03408450704225355
       ],
       "marketMovement": {
-        "started": 70,
-        "compared": 70,
+        "started": 71,
+        "compared": 71,
         "favorable": 30,
-        "average": -0.008752333381386779
+        "average": -0.008629061080240487
       },
       "status": "collecting"
     },
     "goals": {
       "locked": 73,
       "voided": 0,
-      "settled": 66,
-      "open": 7,
-      "profitUnits": -11.779999999999998,
-      "roi": -0.17848484848484844,
+      "settled": 67,
+      "open": 6,
+      "profitUnits": -12.779999999999998,
+      "roi": -0.19074626865671637,
       "interval95": [
-        -0.44636363636363635,
-        0.1062121212121212
+        -0.45597014925373136,
+        0.08671641791044775
       ],
       "marketMovement": {
-        "started": 66,
-        "compared": 65,
-        "favorable": 28,
-        "average": 0.0016267097101979344
+        "started": 70,
+        "compared": 69,
+        "favorable": 29,
+        "average": 0.0011860053198173462
       },
       "status": "collecting"
     }
