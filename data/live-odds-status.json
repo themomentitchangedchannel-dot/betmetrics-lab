@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-19T20:17:51.916Z",
+  "generatedAt": "2026-12-20T10:52:26.725Z",
   "source": "The Odds API",
   "bookmaker": "Betsson",
   "configured": true,
@@ -9,7 +9,7 @@
   "coverage": {
     "total": {
       "forecasts": 53,
-      "matched": 32,
+      "matched": 33,
       "h2h": 32,
       "totals": 32,
       "line25": 32,
@@ -18,7 +18,7 @@
     "byLeague": {
       "Premier League · API": {
         "forecasts": 33,
-        "matched": 15,
+        "matched": 16,
         "h2h": 15,
         "totals": 15,
         "line25": 15,
@@ -42,8 +42,8 @@
       }
     }
   },
-  "quotaRemaining": 338,
-  "quotaUsed": 162,
+  "quotaRemaining": 332,
+  "quotaUsed": 168,
   "skippedLeagues": [
     "BL1"
   ]
