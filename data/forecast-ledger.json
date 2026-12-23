@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T12:22:11.764Z",
+  "generatedAt": "2026-12-23T21:56:59.443Z",
   "records": [
     {
       "id": 560593,
@@ -38237,18 +38237,18 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
         "odds": [
           2.17,
-          3.48,
-          3.29
+          3.43,
+          3.34
         ],
         "ev": [
           0.1030032806838912,
-          -0.14095119280884771,
-          -0.19444201366409752
+          -0.15329384808458257,
+          -0.182199491075406
         ],
         "pick": "H",
         "rule": "v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -38256,8 +38256,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
         "point": 2.5,
         "odds": [
@@ -38353,18 +38353,18 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "7064340b123ba9c9621fc6e531258efa",
         "odds": [
-          1.83,
-          3.48,
-          4.61
+          1.87,
+          3.43,
+          4.41
         ],
         "ev": [
-          -0.14059106077063444,
-          -0.09918629628033182,
-          0.25172156601986284
+          -0.12180616592409088,
+          -0.11212902190848795,
+          0.19741694276520505
         ],
         "pick": "A",
         "rule": "v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -38372,8 +38372,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "7064340b123ba9c9621fc6e531258efa",
         "point": 2.5,
         "odds": [
@@ -38469,17 +38469,17 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "e2a2fa09d2bd02cdc67c863c701b4d39",
         "odds": [
-          4.03,
-          3.62,
+          3.98,
+          3.66,
           1.9
         ],
         "ev": [
-          0.5171341136912524,
-          -0.02407610900256063,
+          0.49831110979930116,
+          -0.013292419599273964,
           -0.32749939455025356
         ],
         "pick": "H",
@@ -38488,17 +38488,17 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "e2a2fa09d2bd02cdc67c863c701b4d39",
         "point": 2.5,
         "odds": [
-          1.79,
-          2.04
+          1.83,
+          2
         ],
         "ev": [
-          -0.1808018451338208,
-          0.10638869501284609
+          -0.16249574111446485,
+          0.084694799032202
         ],
         "pick": "Under",
         "rule": "goals-v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -38585,8 +38585,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "0b8ecdf8f5e3a8d2aed9fb8c890c0f25",
         "odds": [
           2.25,
@@ -38604,8 +38604,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "0b8ecdf8f5e3a8d2aed9fb8c890c0f25",
         "point": 2.5,
         "odds": [
@@ -38701,8 +38701,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "a9308d139486c3c9767c76add61aada4",
         "odds": [
           4.84,
@@ -38720,8 +38720,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "a9308d139486c3c9767c76add61aada4",
         "point": 2.5,
         "odds": [
@@ -38817,17 +38817,17 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "680ffa7384c1137e4ff2049506e55af2",
         "odds": [
-          5.83,
-          4.43,
+          5.85,
+          4.4,
           1.53
         ],
         "ev": [
-          1.5225175588032522,
-          0.11445764853281126,
+          1.5311711353343096,
+          0.10691053127412431,
           -0.5169015848189441
         ],
         "pick": "D",
@@ -38836,8 +38836,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "680ffa7384c1137e4ff2049506e55af2",
         "point": 2.5,
         "odds": [
@@ -38933,36 +38933,36 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "ea74062cacb8d0c5b9267b578f2c63db",
         "odds": [
-          3.92,
-          4.03,
-          1.82
+          3.82,
+          3.98,
+          1.85
         ],
         "ev": [
-          0.06333866449356673,
-          -0.1033027106366905,
-          -0.07865301753608822
+          0.036212678154444955,
+          -0.11442798717965974,
+          -0.0634659793636062
         ],
-        "pick": "H",
+        "pick": null,
         "rule": "v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
       },
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "ea74062cacb8d0c5b9267b578f2c63db",
         "point": 2.5,
         "odds": [
-          1.5,
-          2.64
+          1.51,
+          2.6
         ],
         "ev": [
-          -0.049751911179940045,
-          -0.03243663632330551
+          -0.043416923921139605,
+          -0.0470966872881039
         ],
         "pick": null,
         "rule": "goals-v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -39049,17 +39049,17 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "35e5fdddd98872b3c4efe4a58ce46563",
         "odds": [
-          5.08,
-          4.36,
+          5.03,
+          4.4,
           1.6
         ],
         "ev": [
-          0.435377141554264,
-          -0.08854704410879499,
+          0.4212494137830607,
+          -0.08018509038502242,
           -0.18656543762940914
         ],
         "pick": null,
@@ -39068,17 +39068,17 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "35e5fdddd98872b3c4efe4a58ce46563",
         "point": 2.5,
         "odds": [
-          1.52,
-          2.58
+          1.51,
+          2.6
         ],
         "ev": [
-          0.07802276084625603,
-          -0.24980179143640824
+          0.0709305058406886,
+          -0.24398630144754319
         ],
         "pick": "Over",
         "rule": "goals-v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -39165,18 +39165,18 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "5b74cd66d034e40568553b0e702b69f1",
         "odds": [
-          2.07,
-          3.79,
-          3.28
+          2.02,
+          3.75,
+          3.44
         ],
         "ev": [
-          -0.05815174064488171,
-          -0.1666119501904082,
-          0.06635927438306322
+          -0.08090169860031926,
+          -0.17540760243114262,
+          0.11837679996272477
         ],
         "pick": "A",
         "rule": "v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -39184,8 +39184,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "5b74cd66d034e40568553b0e702b69f1",
         "point": 2.5,
         "odds": [
@@ -39281,8 +39281,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "66cb0f1b125af7ca4659af3183762b24",
         "odds": [
           6.91,
@@ -39300,17 +39300,17 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "66cb0f1b125af7ca4659af3183762b24",
         "point": 2.5,
         "odds": [
-          1.59,
-          2.39
+          1.57,
+          2.43
         ],
         "ev": [
-          -0.2827369561358898,
-          0.31184989004074026
+          -0.2917591327882686,
+          0.3338055367359827
         ],
         "pick": "Under",
         "rule": "goals-v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -39397,8 +39397,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "11f8dde7b5944d106be79aee8c88f4db",
         "odds": [
           4.99,
@@ -39416,8 +39416,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "11f8dde7b5944d106be79aee8c88f4db",
         "point": 2.5,
         "odds": [
@@ -39513,8 +39513,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "7b8e9fbe2e01f6d226912da50200056b",
         "odds": [
           2.54,
@@ -39532,8 +39532,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "7b8e9fbe2e01f6d226912da50200056b",
         "point": 2.5,
         "odds": [
@@ -39629,8 +39629,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "bcbe960e6a5b39536305f784e72be6c9",
         "odds": [
           4.84,
@@ -39648,8 +39648,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "bcbe960e6a5b39536305f784e72be6c9",
         "point": 2.5,
         "odds": [
@@ -39745,8 +39745,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "dd26c58d8d16d61459d2f466db206ed5",
         "odds": [
           5.83,
@@ -39764,8 +39764,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "dd26c58d8d16d61459d2f466db206ed5",
         "point": 2.5,
         "odds": [
@@ -39861,8 +39861,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "59173e89b34c91bdb63264dfe7bc8d44",
         "odds": [
           3.98,
@@ -39880,8 +39880,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "59173e89b34c91bdb63264dfe7bc8d44",
         "point": 2.5,
         "odds": [
@@ -39977,8 +39977,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "7173e037440dfe4d2677523af25d7a9c",
         "odds": [
           2.12,
@@ -39996,8 +39996,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "7173e037440dfe4d2677523af25d7a9c",
         "point": 2.5,
         "odds": [
@@ -40093,18 +40093,18 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "f75d58e41afc77de7f5e1fbf892a579d",
         "odds": [
-          1.63,
-          4.07,
-          5.22
+          1.6,
+          4.13,
+          5.42
         ],
         "ev": [
-          -0.10301046881431863,
-          -0.10584835997630593,
-          0.2006333895844381
+          -0.11951947859074208,
+          -0.09266676331748014,
+          0.2466346688788612
         ],
         "pick": null,
         "rule": "v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -40112,19 +40112,19 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "f75d58e41afc77de7f5e1fbf892a579d",
         "point": 2.5,
         "odds": [
-          1.77,
-          2.08
+          1.73,
+          2.13
         ],
         "ev": [
-          0.0726091589803004,
-          -0.1804672602706353
+          0.048369403975095704,
+          -0.16076695402714103
         ],
-        "pick": "Over",
+        "pick": null,
         "rule": "goals-v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
       }
     },
@@ -40209,18 +40209,18 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "614e16c3fea8e90c03ccb61f5f66eea7",
         "odds": [
-          3.73,
-          3.8,
-          1.92
+          3.63,
+          3.79,
+          1.95
         ],
         "ev": [
-          0.182438557494071,
-          -0.12830732499904784,
-          -0.1290888935207819
+          0.15073779187760783,
+          -0.13060125309115556,
+          -0.11548090748204409
         ],
         "pick": "H",
         "rule": "v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -40228,8 +40228,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "614e16c3fea8e90c03ccb61f5f66eea7",
         "point": 2.5,
         "odds": [
@@ -40325,18 +40325,18 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "3a22512dccf13c475e6592e80fc898e3",
         "odds": [
-          2.63,
-          3.89,
-          2.41
+          2.71,
+          3.8,
+          2.38
         ],
         "ev": [
-          0.0883053231628883,
-          -0.07044925883149544,
-          -0.16315970919566558
+          0.12140966759369864,
+          -0.091955574179867,
+          -0.17357680825132127
         ],
         "pick": "H",
         "rule": "v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -40344,17 +40344,17 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "3a22512dccf13c475e6592e80fc898e3",
         "point": 2.5,
         "odds": [
-          1.42,
-          2.92
+          1.43,
+          2.86
         ],
         "ev": [
-          -0.15802163849655704,
-          0.1886078763450325
+          -0.1520922134155468,
+          0.16418442683109347
         ],
         "pick": "Under",
         "rule": "goals-v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -40441,18 +40441,18 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "9c2249676e25040a6e28e430b8067ed3",
         "odds": [
-          4.59,
-          4.21,
-          1.68
+          4.82,
+          4.29,
+          1.63
         ],
         "ev": [
-          0.32733285447481975,
-          -0.04375271946593795,
-          -0.18741153922260856
+          0.3938440868341244,
+          -0.025581749764578054,
+          -0.21159571960288814
         ],
         "pick": "H",
         "rule": "v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -40460,8 +40460,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:37Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:55:53Z",
         "eventId": "9c2249676e25040a6e28e430b8067ed3",
         "point": 2.5,
         "odds": [
@@ -40877,8 +40877,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:20:59Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:14Z",
         "eventId": "ff08e916069f446df13d7d0f27d89022",
         "odds": [
           4.55,
@@ -40896,8 +40896,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:20:59Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:14Z",
         "eventId": "ff08e916069f446df13d7d0f27d89022",
         "point": 2.5,
         "odds": [
@@ -40993,8 +40993,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:20:59Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:15Z",
         "eventId": "c2478bdbc2c0590f4acf60d1cc4c0f04",
         "odds": [
           2.6,
@@ -41012,8 +41012,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:20:59Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:15Z",
         "eventId": "c2478bdbc2c0590f4acf60d1cc4c0f04",
         "point": 2.5,
         "odds": [
@@ -41189,18 +41189,18 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:29Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
         "eventId": "af77ba575e7ab544baf7f063b89d1d3c",
         "odds": [
-          2.8,
-          2.95,
-          2.8
+          2.75,
+          2.98,
+          2.82
         ],
         "ev": [
-          0.11511123956324765,
-          -0.09802464804213029,
-          -0.171223438031734
+          0.0951985388567611,
+          -0.08885201734425374,
+          -0.16530360544624645
         ],
         "pick": "H",
         "rule": "v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -41208,8 +41208,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:29Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
         "eventId": "af77ba575e7ab544baf7f063b89d1d3c",
         "point": 2.5,
         "odds": [
@@ -41305,8 +41305,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:29Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
         "eventId": "cfbcaad691a9bb0dd489b71b3e36af54",
         "odds": [
           2.28,
@@ -41324,8 +41324,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:29Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
         "eventId": "cfbcaad691a9bb0dd489b71b3e36af54",
         "point": 2.5,
         "odds": [
@@ -41421,8 +41421,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:29Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
         "eventId": "19cd4e77eb4b0ccc0a46af26273d2cc6",
         "odds": [
           3.5,
@@ -41440,8 +41440,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:29Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
         "eventId": "19cd4e77eb4b0ccc0a46af26273d2cc6",
         "point": 2.5,
         "odds": [
@@ -41537,8 +41537,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:29Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
         "eventId": "548e3a827dcbe0ca258fc8b87c6cf651",
         "odds": [
           1.35,
@@ -41556,8 +41556,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:29Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
         "eventId": "548e3a827dcbe0ca258fc8b87c6cf651",
         "point": 2.5,
         "odds": [
@@ -41653,8 +41653,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:29Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
         "eventId": "c56867f3f674ea9250a42bfb53903091",
         "odds": [
           4.8,
@@ -41672,8 +41672,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:29Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
         "eventId": "c56867f3f674ea9250a42bfb53903091",
         "point": 2.5,
         "odds": [
@@ -41849,8 +41849,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:20:59Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:15Z",
         "eventId": "53155e04237a95a51fdf43b877839d10",
         "odds": [
           1.9,
@@ -41868,8 +41868,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:20:59Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:15Z",
         "eventId": "53155e04237a95a51fdf43b877839d10",
         "point": 2.5,
         "odds": [
@@ -41965,18 +41965,18 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:20:59Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:15Z",
         "eventId": "fc024ad509a94c943ee4a8f95afbd47a",
         "odds": [
           1.08,
-          10,
-          28
+          10.5,
+          27
         ],
         "ev": [
           -0.18260750825699512,
-          0.697132730906137,
-          1.0563711601256536
+          0.781989367451444,
+          0.9829293329783089
         ],
         "pick": null,
         "rule": "v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -41984,17 +41984,17 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:20:59Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:15Z",
         "eventId": "fc024ad509a94c943ee4a8f95afbd47a",
         "point": 2.5,
         "odds": [
-          1.33,
-          3.37
+          1.32,
+          3.42
         ],
         "ev": [
-          -0.3399135344175068,
-          0.697450083448871
+          -0.3448765905497061,
+          0.7226348027878748
         ],
         "pick": "Under",
         "rule": "goals-v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -42081,18 +42081,18 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:20:59Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:15Z",
         "eventId": "b5903f892ee330960d3215c42390d6af",
         "odds": [
-          3.95,
-          4,
-          1.8
+          4.1,
+          4.05,
+          1.75
         ],
         "ev": [
-          0.7254943898596244,
-          -0.11245847088763983,
-          -0.3856949290492514
+          0.7910194932720149,
+          -0.1013642017737354,
+          -0.40275895879788337
         ],
         "pick": "H",
         "rule": "v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -42100,8 +42100,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:20:59Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:15Z",
         "eventId": "b5903f892ee330960d3215c42390d6af",
         "point": 2.5,
         "odds": [
@@ -42197,8 +42197,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:20:59Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:15Z",
         "eventId": "b8be5d6fc3274b3e4ab7f0d8b405a186",
         "odds": [
           2.58,
@@ -42216,8 +42216,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:20:59Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:15Z",
         "eventId": "b8be5d6fc3274b3e4ab7f0d8b405a186",
         "point": 2.5,
         "odds": [
@@ -42353,18 +42353,18 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:29Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
         "eventId": "4a44ba4af189b53114dec27d2732e98e",
         "odds": [
-          1.19,
-          7.5,
-          12.5
+          1.2,
+          7.3,
+          12
         ],
         "ev": [
-          -0.11464138163044979,
-          0.12955316990891652,
-          0.3174258964100314
+          -0.1072013932407897,
+          0.0994317520446788,
+          0.26472886055363
         ],
         "pick": null,
         "rule": "v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -42372,8 +42372,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:29Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
         "eventId": "4a44ba4af189b53114dec27d2732e98e",
         "point": 2.5,
         "odds": [
@@ -42469,8 +42469,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:29Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
         "eventId": "59cacc326bd8d731bcd2319bd9a58cd2",
         "odds": [
           3.4,
@@ -42488,8 +42488,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:29Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
         "eventId": "59cacc326bd8d731bcd2319bd9a58cd2",
         "point": 2.5,
         "odds": [
@@ -42585,8 +42585,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:29Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
         "eventId": "e38c9cf0c412a729c225fa2b844f4ee4",
         "odds": [
           1.26,
@@ -42604,8 +42604,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:29Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
         "eventId": "e38c9cf0c412a729c225fa2b844f4ee4",
         "point": 2.5,
         "odds": [
@@ -42701,8 +42701,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:29Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
         "eventId": "a4b6f876d00cf267fe28f4bca33b3f4e",
         "odds": [
           7.7,
@@ -42720,8 +42720,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:29Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
         "eventId": "a4b6f876d00cf267fe28f4bca33b3f4e",
         "point": 2.5,
         "odds": [
@@ -42817,8 +42817,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:29Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
         "eventId": "b55726d50de69aed81b7f557d280e5fe",
         "odds": [
           3.75,
@@ -42836,8 +42836,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:29Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
         "eventId": "b55726d50de69aed81b7f557d280e5fe",
         "point": 2.5,
         "odds": [
@@ -42933,8 +42933,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:20:59Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:16Z",
         "eventId": "efabfbb5bd7d70d3ca419c19f0080f97",
         "odds": [
           1.62,
@@ -42952,8 +42952,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:20:59Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:16Z",
         "eventId": "efabfbb5bd7d70d3ca419c19f0080f97",
         "point": 2.5,
         "odds": [
@@ -43249,8 +43249,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:29Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
         "eventId": "b124ae60cde9ff40726f7eba2d907def",
         "odds": [
           2.32,
@@ -43268,8 +43268,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:29Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
         "eventId": "b124ae60cde9ff40726f7eba2d907def",
         "point": 2.5,
         "odds": [
@@ -43365,8 +43365,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:29Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
         "eventId": "50a4b42d2076075a7c8685b5faa5409d",
         "odds": [
           5.45,
@@ -43384,8 +43384,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:29Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
         "eventId": "50a4b42d2076075a7c8685b5faa5409d",
         "point": 2.5,
         "odds": [
@@ -43481,8 +43481,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:29Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
         "eventId": "2b207bc77eba283e25b2bb032cefe72c",
         "odds": [
           1.78,
@@ -43500,17 +43500,17 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:29Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
         "eventId": "2b207bc77eba283e25b2bb032cefe72c",
         "point": 2.5,
         "odds": [
-          1.73,
-          2.13
+          1.76,
+          2.09
         ],
         "ev": [
-          -0.02894318707884047,
-          -0.065578619376919
+          -0.01210405159465855,
+          -0.08312643873134307
         ],
         "pick": null,
         "rule": "goals-v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -43597,8 +43597,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:29Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
         "eventId": "4884d49402c0dbdbce082a080b94d2eb",
         "odds": [
           1.48,
@@ -43616,8 +43616,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2026-12-23T12:22:12.204Z",
-        "bookmakerUpdatedAt": "2026-12-23T12:21:29Z",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
         "eventId": "4884d49402c0dbdbce082a080b94d2eb",
         "point": 2.5,
         "odds": [
@@ -43627,6 +43627,630 @@
         "ev": [
           0.008912237112689514,
           -0.10869476605790052
+        ],
+        "pick": null,
+        "rule": "goals-v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
+      }
+    },
+    {
+      "id": 560737,
+      "league": "Premier League · API",
+      "fixtureStatus": "TIMED",
+      "kickoffUtc": "2027-01-06T19:30:00Z",
+      "home": "Fulham FC",
+      "away": "Tottenham Hotspur FC",
+      "predictedAt": "2026-12-23T21:56:59.443Z",
+      "probs": [
+        0.38955363854259334,
+        0.27002142717601624,
+        0.34042493428139053
+      ],
+      "baseline": [
+        0.42777777777777776,
+        0.2796296296296296,
+        0.29259259259259257
+      ],
+      "trainingMatches": 540,
+      "result": null,
+      "goalsForecast": {
+        "model": "independent-poisson-goals-v1",
+        "predictedAt": "2026-12-23T21:56:59.443Z",
+        "expectedHome": 1.2982443696432822,
+        "expectedAway": 1.1952383292498283,
+        "probs": {
+          "over25": 0.4545140083446426,
+          "btts": 0.5069792204136698
+        }
+      },
+      "challenger": {
+        "model": "recency-v2",
+        "predictedAt": "2026-12-23T21:56:59.443Z",
+        "probs": [
+          0.38430104429356243,
+          0.27705148516650585,
+          0.33864747053993177
+        ]
+      }
+    },
+    {
+      "id": 560740,
+      "league": "Premier League · API",
+      "fixtureStatus": "TIMED",
+      "kickoffUtc": "2027-01-06T19:30:00Z",
+      "home": "Crystal Palace FC",
+      "away": "Chelsea FC",
+      "predictedAt": "2026-12-23T21:56:59.443Z",
+      "probs": [
+        0.2616898328172072,
+        0.22727667646019264,
+        0.5110334907226002
+      ],
+      "baseline": [
+        0.42777777777777776,
+        0.2796296296296296,
+        0.29259259259259257
+      ],
+      "trainingMatches": 540,
+      "result": null,
+      "goalsForecast": {
+        "model": "independent-poisson-goals-v1",
+        "predictedAt": "2026-12-23T21:56:59.443Z",
+        "expectedHome": 1.266509402684565,
+        "expectedAway": 1.8507842077319403,
+        "probs": {
+          "over25": 0.6025687514436671,
+          "btts": 0.6053493239935553
+        }
+      },
+      "challenger": {
+        "model": "recency-v2",
+        "predictedAt": "2026-12-23T21:56:59.443Z",
+        "probs": [
+          0.3304045145753335,
+          0.22707232290117776,
+          0.4425231625234887
+        ]
+      }
+    },
+    {
+      "id": 560741,
+      "league": "Premier League · API",
+      "fixtureStatus": "TIMED",
+      "kickoffUtc": "2027-01-06T19:30:00Z",
+      "home": "Ipswich Town FC",
+      "away": "Coventry City FC",
+      "predictedAt": "2026-12-23T21:56:59.443Z",
+      "probs": [
+        0.4930166072552571,
+        0.24787957389856946,
+        0.2591038188461734
+      ],
+      "baseline": [
+        0.42777777777777776,
+        0.2796296296296296,
+        0.29259259259259257
+      ],
+      "trainingMatches": 540,
+      "result": null,
+      "goalsForecast": {
+        "model": "independent-poisson-goals-v1",
+        "predictedAt": "2026-12-23T21:56:59.443Z",
+        "expectedHome": 1.6120382968002018,
+        "expectedAway": 1.0980692471920543,
+        "probs": {
+          "over25": 0.5088482414644202,
+          "btts": 0.5335346564084401
+        }
+      },
+      "challenger": {
+        "model": "recency-v2",
+        "predictedAt": "2026-12-23T21:56:59.443Z",
+        "probs": [
+          0.47989723893037606,
+          0.2464684434387729,
+          0.27363431763085094
+        ]
+      }
+    },
+    {
+      "id": 560733,
+      "league": "Premier League · API",
+      "fixtureStatus": "TIMED",
+      "kickoffUtc": "2027-01-06T20:15:00Z",
+      "home": "Leeds United FC",
+      "away": "Manchester City FC",
+      "predictedAt": "2026-12-23T21:56:59.443Z",
+      "probs": [
+        0.36699746089187496,
+        0.26367545827464367,
+        0.3693270808334815
+      ],
+      "baseline": [
+        0.42777777777777776,
+        0.2796296296296296,
+        0.29259259259259257
+      ],
+      "trainingMatches": 540,
+      "result": null,
+      "goalsForecast": {
+        "model": "independent-poisson-goals-v1",
+        "predictedAt": "2026-12-23T21:56:59.443Z",
+        "expectedHome": 1.2995195015447825,
+        "expectedAway": 1.3044946633624208,
+        "probs": {
+          "over25": 0.48257769145535034,
+          "btts": 0.5300036507296244
+        }
+      },
+      "challenger": {
+        "model": "recency-v2",
+        "predictedAt": "2026-12-23T21:56:59.443Z",
+        "probs": [
+          0.44855738780998106,
+          0.2580902243808414,
+          0.2933523878091776
+        ]
+      }
+    },
+    {
+      "id": 558459,
+      "league": "Serie A · API",
+      "fixtureStatus": "TIMED",
+      "kickoffUtc": "2027-01-06T14:00:00Z",
+      "home": "Frosinone Calcio",
+      "away": "Bologna FC 1909",
+      "predictedAt": "2026-12-23T21:56:59.443Z",
+      "probs": [
+        0.3891440552142866,
+        0.2169261211142695,
+        0.3939298236714439
+      ],
+      "baseline": [
+        0.4111111111111111,
+        0.24074074074074073,
+        0.34814814814814815
+      ],
+      "trainingMatches": 540,
+      "result": null,
+      "goalsForecast": {
+        "model": "independent-poisson-goals-v1",
+        "predictedAt": "2026-12-23T21:56:59.443Z",
+        "expectedHome": 1.8304582190259675,
+        "expectedAway": 1.842385637197912,
+        "probs": {
+          "over25": 0.70994247710277,
+          "btts": 0.7066250444633954
+        }
+      },
+      "challenger": {
+        "model": "recency-v2",
+        "predictedAt": "2026-12-23T21:56:59.443Z",
+        "probs": [
+          0.3834198932593443,
+          0.21993011099610107,
+          0.3966499957445546
+        ]
+      },
+      "oddsSnapshot": {
+        "bookmaker": "betsson",
+        "bookmakerTitle": "Betsson",
+        "source": "The Odds API",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
+        "eventId": "08cff1d61a4e243b19aa2953d8cae7d2",
+        "odds": [
+          2.35,
+          3.7,
+          2.8
+        ],
+        "ev": [
+          -0.08551147024642647,
+          -0.19737335187720273,
+          0.10300350628004296
+        ],
+        "pick": "A",
+        "rule": "v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
+      },
+      "totals25Snapshot": {
+        "bookmaker": "betsson",
+        "source": "The Odds API",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
+        "eventId": "08cff1d61a4e243b19aa2953d8cae7d2",
+        "point": 2.5,
+        "odds": [
+          1.51,
+          2.61
+        ],
+        "ev": [
+          0.0720131404251827,
+          -0.2429498652382298
+        ],
+        "pick": "Over",
+        "rule": "goals-v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
+      },
+      "latestOddsSnapshot": {
+        "bookmaker": "betsson",
+        "bookmakerTitle": "Betsson",
+        "source": "The Odds API",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
+        "eventId": "08cff1d61a4e243b19aa2953d8cae7d2",
+        "odds": [
+          2.35,
+          3.7,
+          2.8
+        ],
+        "ev": [
+          -0.08551147024642647,
+          -0.19737335187720273,
+          0.10300350628004296
+        ],
+        "pick": "A",
+        "rule": "v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
+      },
+      "latestTotals25Snapshot": {
+        "bookmaker": "betsson",
+        "source": "The Odds API",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
+        "eventId": "08cff1d61a4e243b19aa2953d8cae7d2",
+        "point": 2.5,
+        "odds": [
+          1.51,
+          2.61
+        ],
+        "ev": [
+          0.0720131404251827,
+          -0.2429498652382298
+        ],
+        "pick": "Over",
+        "rule": "goals-v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
+      }
+    },
+    {
+      "id": 558468,
+      "league": "Serie A · API",
+      "fixtureStatus": "TIMED",
+      "kickoffUtc": "2027-01-06T14:00:00Z",
+      "home": "US Lecce",
+      "away": "Parma Calcio 1913",
+      "predictedAt": "2026-12-23T21:56:59.443Z",
+      "probs": [
+        0.3153974370211002,
+        0.31885825097723547,
+        0.3657443120016644
+      ],
+      "baseline": [
+        0.4111111111111111,
+        0.24074074074074073,
+        0.34814814814814815
+      ],
+      "trainingMatches": 540,
+      "result": null,
+      "goalsForecast": {
+        "model": "independent-poisson-goals-v1",
+        "predictedAt": "2026-12-23T21:56:59.443Z",
+        "expectedHome": 0.8975336970710756,
+        "expectedAway": 0.991486857224205,
+        "probs": {
+          "over25": 0.2933164000395634,
+          "btts": 0.3726216066843461
+        }
+      },
+      "challenger": {
+        "model": "recency-v2",
+        "predictedAt": "2026-12-23T21:56:59.443Z",
+        "probs": [
+          0.3454166695265064,
+          0.27760873334673375,
+          0.37697459712675985
+        ]
+      },
+      "oddsSnapshot": {
+        "bookmaker": "betsson",
+        "bookmakerTitle": "Betsson",
+        "source": "The Odds API",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
+        "eventId": "739cf9c3fce5b48862ad154d767353af",
+        "odds": [
+          2.05,
+          3.3,
+          3.85
+        ],
+        "ev": [
+          -0.3534352541067447,
+          0.05223222822487705,
+          0.408115601206408
+        ],
+        "pick": "A",
+        "rule": "v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
+      },
+      "totals25Snapshot": {
+        "bookmaker": "betsson",
+        "source": "The Odds API",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
+        "eventId": "739cf9c3fce5b48862ad154d767353af",
+        "point": 2.5,
+        "odds": [
+          2.03,
+          1.81
+        ],
+        "ev": [
+          -0.40456770791968644,
+          0.27909731592839027
+        ],
+        "pick": "Under",
+        "rule": "goals-v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
+      },
+      "latestOddsSnapshot": {
+        "bookmaker": "betsson",
+        "bookmakerTitle": "Betsson",
+        "source": "The Odds API",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
+        "eventId": "739cf9c3fce5b48862ad154d767353af",
+        "odds": [
+          2.05,
+          3.3,
+          3.85
+        ],
+        "ev": [
+          -0.3534352541067447,
+          0.05223222822487705,
+          0.408115601206408
+        ],
+        "pick": "A",
+        "rule": "v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
+      },
+      "latestTotals25Snapshot": {
+        "bookmaker": "betsson",
+        "source": "The Odds API",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
+        "eventId": "739cf9c3fce5b48862ad154d767353af",
+        "point": 2.5,
+        "odds": [
+          2.03,
+          1.81
+        ],
+        "ev": [
+          -0.40456770791968644,
+          0.27909731592839027
+        ],
+        "pick": "Under",
+        "rule": "goals-v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
+      }
+    },
+    {
+      "id": 558466,
+      "league": "Serie A · API",
+      "fixtureStatus": "TIMED",
+      "kickoffUtc": "2027-01-06T17:00:00Z",
+      "home": "Atalanta BC",
+      "away": "Como 1907",
+      "predictedAt": "2026-12-23T21:56:59.443Z",
+      "probs": [
+        0.30915381303527306,
+        0.26359524226942305,
+        0.42725094469530384
+      ],
+      "baseline": [
+        0.4111111111111111,
+        0.24074074074074073,
+        0.34814814814814815
+      ],
+      "trainingMatches": 540,
+      "result": null,
+      "goalsForecast": {
+        "model": "independent-poisson-goals-v1",
+        "predictedAt": "2026-12-23T21:56:59.443Z",
+        "expectedHome": 1.1560846473867794,
+        "expectedAway": 1.4072462430874655,
+        "probs": {
+          "over25": 0.47232639784838426,
+          "btts": 0.5175151584086546
+        }
+      },
+      "challenger": {
+        "model": "recency-v2",
+        "predictedAt": "2026-12-23T21:56:59.443Z",
+        "probs": [
+          0.34977723577715514,
+          0.24399649822400696,
+          0.4062262659988379
+        ]
+      },
+      "oddsSnapshot": {
+        "bookmaker": "betsson",
+        "bookmakerTitle": "Betsson",
+        "source": "The Odds API",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
+        "eventId": "c00bd8b761b9d8a27296d16bf9e20571",
+        "odds": [
+          3.15,
+          3.7,
+          2.18
+        ],
+        "ev": [
+          -0.026165488938889925,
+          -0.024697603603134666,
+          -0.06859294056423759
+        ],
+        "pick": null,
+        "rule": "v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
+      },
+      "totals25Snapshot": {
+        "bookmaker": "betsson",
+        "source": "The Odds API",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
+        "eventId": "c00bd8b761b9d8a27296d16bf9e20571",
+        "point": 2.5,
+        "odds": [
+          1.47,
+          2.71
+        ],
+        "ev": [
+          -0.30568019516287515,
+          0.42999546183087856
+        ],
+        "pick": "Under",
+        "rule": "goals-v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
+      },
+      "latestOddsSnapshot": {
+        "bookmaker": "betsson",
+        "bookmakerTitle": "Betsson",
+        "source": "The Odds API",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
+        "eventId": "c00bd8b761b9d8a27296d16bf9e20571",
+        "odds": [
+          3.15,
+          3.7,
+          2.18
+        ],
+        "ev": [
+          -0.026165488938889925,
+          -0.024697603603134666,
+          -0.06859294056423759
+        ],
+        "pick": null,
+        "rule": "v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
+      },
+      "latestTotals25Snapshot": {
+        "bookmaker": "betsson",
+        "source": "The Odds API",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
+        "eventId": "c00bd8b761b9d8a27296d16bf9e20571",
+        "point": 2.5,
+        "odds": [
+          1.47,
+          2.71
+        ],
+        "ev": [
+          -0.30568019516287515,
+          0.42999546183087856
+        ],
+        "pick": "Under",
+        "rule": "goals-v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
+      }
+    },
+    {
+      "id": 558467,
+      "league": "Serie A · API",
+      "fixtureStatus": "TIMED",
+      "kickoffUtc": "2027-01-06T19:45:00Z",
+      "home": "SS Lazio",
+      "away": "FC Internazionale Milano",
+      "predictedAt": "2026-12-23T21:56:59.443Z",
+      "probs": [
+        0.28086320637412143,
+        0.21609722962429592,
+        0.5030395640015827
+      ],
+      "baseline": [
+        0.4111111111111111,
+        0.24074074074074073,
+        0.34814814814814815
+      ],
+      "trainingMatches": 540,
+      "result": null,
+      "goalsForecast": {
+        "model": "independent-poisson-goals-v1",
+        "predictedAt": "2026-12-23T21:56:59.443Z",
+        "expectedHome": 1.4601576814184765,
+        "expectedAway": 2.0050056638499942,
+        "probs": {
+          "over25": 0.6726613256095055,
+          "btts": 0.6644087062726183
+        }
+      },
+      "challenger": {
+        "model": "recency-v2",
+        "predictedAt": "2026-12-23T21:56:59.443Z",
+        "probs": [
+          0.34698340423141316,
+          0.21639751241018182,
+          0.4366190833584051
+        ]
+      },
+      "oddsSnapshot": {
+        "bookmaker": "betsson",
+        "bookmakerTitle": "Betsson",
+        "source": "The Odds API",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
+        "eventId": "7310b32b178552e3140f1a223f4cc683",
+        "odds": [
+          3.2,
+          3.8,
+          2.1
+        ],
+        "ev": [
+          -0.10123773960281135,
+          -0.17883052742767558,
+          0.056383084403323736
+        ],
+        "pick": "A",
+        "rule": "v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
+      },
+      "totals25Snapshot": {
+        "bookmaker": "betsson",
+        "source": "The Odds API",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
+        "eventId": "7310b32b178552e3140f1a223f4cc683",
+        "point": 2.5,
+        "odds": [
+          1.53,
+          2.54
+        ],
+        "ev": [
+          0.02917182818254349,
+          -0.16855976704814402
+        ],
+        "pick": null,
+        "rule": "goals-v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
+      },
+      "latestOddsSnapshot": {
+        "bookmaker": "betsson",
+        "bookmakerTitle": "Betsson",
+        "source": "The Odds API",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
+        "eventId": "7310b32b178552e3140f1a223f4cc683",
+        "odds": [
+          3.2,
+          3.8,
+          2.1
+        ],
+        "ev": [
+          -0.10123773960281135,
+          -0.17883052742767558,
+          0.056383084403323736
+        ],
+        "pick": "A",
+        "rule": "v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
+      },
+      "latestTotals25Snapshot": {
+        "bookmaker": "betsson",
+        "source": "The Odds API",
+        "quotedAt": "2026-12-23T21:56:59.939Z",
+        "bookmakerUpdatedAt": "2026-12-23T21:56:10Z",
+        "eventId": "7310b32b178552e3140f1a223f4cc683",
+        "point": 2.5,
+        "odds": [
+          1.53,
+          2.54
+        ],
+        "ev": [
+          0.02917182818254349,
+          -0.16855976704814402
         ],
         "pick": null,
         "rule": "goals-v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
