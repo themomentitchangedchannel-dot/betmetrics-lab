@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T12:31:14.916Z",
+  "generatedAt": "2026-12-24T22:00:31.658Z",
   "records": [
     {
       "id": "564700",
@@ -3894,8 +3894,8 @@
       "result": null,
       "latestComparableQuote": {
         "odds": 4.79,
-        "quotedAt": "2026-12-24T12:31:14.046Z",
-        "bookmakerUpdatedAt": "2026-12-24T12:31:14Z"
+        "quotedAt": "2026-12-24T22:00:30.942Z",
+        "bookmakerUpdatedAt": "2026-12-24T22:00:24Z"
       }
     },
     {
@@ -3919,9 +3919,9 @@
       "selectedAt": "2026-12-23T21:57:01.070Z",
       "result": null,
       "latestComparableQuote": {
-        "odds": 4.03,
-        "quotedAt": "2026-12-24T12:31:14.046Z",
-        "bookmakerUpdatedAt": "2026-12-24T12:31:14Z"
+        "odds": 4.16,
+        "quotedAt": "2026-12-24T22:00:30.942Z",
+        "bookmakerUpdatedAt": "2026-12-24T22:00:24Z"
       }
     },
     {
@@ -3946,8 +3946,8 @@
       "result": null,
       "latestComparableQuote": {
         "odds": 3.1,
-        "quotedAt": "2026-12-24T12:31:14.046Z",
-        "bookmakerUpdatedAt": "2026-12-24T12:31:14Z"
+        "quotedAt": "2026-12-24T22:00:30.942Z",
+        "bookmakerUpdatedAt": "2026-12-24T22:00:24Z"
       }
     },
     {
@@ -3972,8 +3972,8 @@
       "result": null,
       "latestComparableQuote": {
         "odds": 4.41,
-        "quotedAt": "2026-12-24T12:31:14.046Z",
-        "bookmakerUpdatedAt": "2026-12-24T12:31:14Z"
+        "quotedAt": "2026-12-24T22:00:30.942Z",
+        "bookmakerUpdatedAt": "2026-12-24T22:00:24Z"
       }
     },
     {
@@ -3998,9 +3998,72 @@
       "result": null,
       "latestComparableQuote": {
         "odds": 2.4,
-        "quotedAt": "2026-12-24T12:31:14.046Z",
-        "bookmakerUpdatedAt": "2026-12-24T12:31:14Z"
+        "quotedAt": "2026-12-24T22:00:30.942Z",
+        "bookmakerUpdatedAt": "2026-12-24T22:00:24Z"
       }
+    },
+    {
+      "id": "560706",
+      "league": "Premier League · API",
+      "home": "Coventry City FC",
+      "away": "Chelsea FC",
+      "kickoffUtc": "2026-12-27T14:00:00Z",
+      "day": "2026-12-27",
+      "market": "h2h",
+      "pick": "H",
+      "label": "1",
+      "odds": 4.9,
+      "probability": 0.2825545554240677,
+      "ev": 0.38451732157793184,
+      "predictedAt": "2026-12-13T19:58:17.704Z",
+      "quotedAt": "2026-12-24T22:00:30.942Z",
+      "bookmaker": "betsson",
+      "bookmakerUpdatedAt": "2026-12-24T22:00:24Z",
+      "eventId": "35e5fdddd98872b3c4efe4a58ce46563",
+      "selectedAt": "2026-12-24T22:00:31.658Z",
+      "result": null
+    },
+    {
+      "id": "560704",
+      "league": "Premier League · API",
+      "home": "Crystal Palace FC",
+      "away": "Arsenal FC",
+      "kickoffUtc": "2026-12-27T19:00:00Z",
+      "day": "2026-12-27",
+      "market": "goals",
+      "pick": "Under",
+      "label": "Manj 2,5",
+      "odds": 2.39,
+      "probability": 0.5488911673810628,
+      "ev": 0.31184989004074026,
+      "predictedAt": "2026-12-13T19:58:17.704Z",
+      "quotedAt": "2026-12-24T22:00:30.942Z",
+      "bookmaker": "betsson",
+      "bookmakerUpdatedAt": "2026-12-24T22:00:24Z",
+      "eventId": "66cb0f1b125af7ca4659af3183762b24",
+      "selectedAt": "2026-12-24T22:00:31.658Z",
+      "result": null
+    },
+    {
+      "id": "560703",
+      "league": "Premier League · API",
+      "home": "Manchester United FC",
+      "away": "Nottingham Forest FC",
+      "kickoffUtc": "2026-12-27T16:30:00Z",
+      "day": "2026-12-27",
+      "market": "goals",
+      "pick": "Over",
+      "label": "Več 2,5",
+      "odds": 1.64,
+      "probability": 0.6803119856847808,
+      "ev": 0.1157116565230405,
+      "predictedAt": "2026-12-13T19:58:17.704Z",
+      "quotedAt": "2026-12-24T22:00:30.942Z",
+      "bookmaker": "betsson",
+      "bookmakerUpdatedAt": "2026-12-24T22:00:24Z",
+      "eventId": "5b74cd66d034e40568553b0e702b69f1",
+      "selectedAt": "2026-12-24T22:00:31.658Z",
+      "result": null
     }
   ]
 }
