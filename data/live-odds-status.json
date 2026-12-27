@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-27T11:50:36.025Z",
+  "generatedAt": "2026-12-27T21:27:34.782Z",
   "source": "The Odds API",
   "bookmaker": "Betsson",
   "configured": true,
@@ -8,32 +8,32 @@
   "warnings": [],
   "coverage": {
     "total": {
-      "forecasts": 71,
+      "forecasts": 77,
       "matched": 53,
-      "h2h": 42,
-      "totals": 42,
-      "line25": 42,
-      "valid25": 42
+      "h2h": 43,
+      "totals": 43,
+      "line25": 43,
+      "valid25": 43
     },
     "byLeague": {
       "Premier League · API": {
-        "forecasts": 33,
-        "matched": 23,
+        "forecasts": 30,
+        "matched": 20,
+        "h2h": 10,
+        "totals": 10,
+        "line25": 10,
+        "valid25": 10
+      },
+      "La Liga · API": {
+        "forecasts": 19,
+        "matched": 13,
         "h2h": 13,
         "totals": 13,
         "line25": 13,
         "valid25": 13
       },
-      "La Liga · API": {
-        "forecasts": 14,
-        "matched": 10,
-        "h2h": 9,
-        "totals": 9,
-        "line25": 9,
-        "valid25": 9
-      },
       "Serie A · API": {
-        "forecasts": 24,
+        "forecasts": 28,
         "matched": 20,
         "h2h": 20,
         "totals": 20,
@@ -42,8 +42,8 @@
       }
     }
   },
-  "quotaRemaining": 248,
-  "quotaUsed": 252,
+  "quotaRemaining": 242,
+  "quotaUsed": 258,
   "skippedLeagues": [
     "BL1"
   ]

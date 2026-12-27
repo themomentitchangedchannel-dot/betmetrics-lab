@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T20:35:23.643Z",
+  "generatedAt": "2026-12-27T21:27:38.814Z",
   "source": "football-data.co.uk",
   "book": "Bet365",
   "oddsType": "closing",
@@ -65,58 +65,58 @@
     },
     {
       "season": 2026,
-      "n": 424,
-      "matched": 498,
-      "completed": 605,
-      "brierModel": 0.5959596810488584,
-      "brierMarket": 0.5701145298412764,
-      "selected": 245,
-      "profitUnits": -36.31999999999999,
-      "roi": -0.14824489795918364,
+      "n": 457,
+      "matched": 531,
+      "completed": 628,
+      "brierModel": 0.5896638502799769,
+      "brierMarket": 0.5625658770010575,
+      "selected": 266,
+      "profitUnits": -38.02,
+      "roi": -0.1429323308270677,
       "byLeague": [
         {
           "league": "Premier League · API",
-          "completed": 150,
-          "matched": 150,
+          "completed": 170,
+          "matched": 160,
           "missingOdds": 0,
           "resultMismatch": 0,
           "noPrediction": 23,
-          "eligible": 127,
-          "selected": 84,
-          "profitUnits": -16.58
+          "eligible": 137,
+          "selected": 88,
+          "profitUnits": -12.079999999999998
         },
         {
           "league": "La Liga · API",
-          "completed": 170,
-          "matched": 161,
+          "completed": 172,
+          "matched": 171,
           "missingOdds": 0,
           "resultMismatch": 0,
           "noPrediction": 23,
-          "eligible": 138,
-          "selected": 82,
-          "profitUnits": -12.23
+          "eligible": 148,
+          "selected": 89,
+          "profitUnits": -15.83
         },
         {
           "league": "Serie A · API",
-          "completed": 159,
-          "matched": 135,
+          "completed": 160,
+          "matched": 144,
           "missingOdds": 0,
           "resultMismatch": 0,
           "noPrediction": 21,
-          "eligible": 114,
-          "selected": 60,
-          "profitUnits": -10.760000000000002
+          "eligible": 123,
+          "selected": 68,
+          "profitUnits": -11.360000000000003
         },
         {
           "league": "Bundesliga · API",
           "completed": 126,
-          "matched": 52,
+          "matched": 56,
           "missingOdds": 0,
           "resultMismatch": 0,
           "noPrediction": 7,
-          "eligible": 45,
-          "selected": 19,
-          "profitUnits": 3.25
+          "eligible": 49,
+          "selected": 21,
+          "profitUnits": 1.25
         }
       ]
     }
