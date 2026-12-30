@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T12:53:13.574Z",
+  "generatedAt": "2026-12-30T22:47:03.643Z",
   "records": [
     {
       "id": "564700",
@@ -4177,7 +4177,7 @@
       "bookmakerUpdatedAt": "2026-12-27T21:27:32Z",
       "eventId": "59173e89b34c91bdb63264dfe7bc8d44",
       "selectedAt": "2026-12-27T21:27:35.199Z",
-      "result": null,
+      "result": "A",
       "latestComparableQuote": {
         "odds": 4.58,
         "quotedAt": "2026-12-30T12:53:13.139Z",
@@ -4203,7 +4203,7 @@
       "bookmakerUpdatedAt": "2026-12-27T21:27:32Z",
       "eventId": "7173e037440dfe4d2677523af25d7a9c",
       "selectedAt": "2026-12-27T21:27:35.199Z",
-      "result": null,
+      "result": "D",
       "latestComparableQuote": {
         "odds": 3.67,
         "quotedAt": "2026-12-30T12:53:13.139Z",
@@ -4229,7 +4229,7 @@
       "bookmakerUpdatedAt": "2026-12-27T21:27:32Z",
       "eventId": "dd26c58d8d16d61459d2f466db206ed5",
       "selectedAt": "2026-12-27T21:27:35.199Z",
-      "result": null,
+      "result": "Over",
       "latestComparableQuote": {
         "odds": 1.89,
         "quotedAt": "2026-12-30T12:53:13.139Z",
@@ -4255,7 +4255,7 @@
       "bookmakerUpdatedAt": "2026-12-27T21:27:32Z",
       "eventId": "3a22512dccf13c475e6592e80fc898e3",
       "selectedAt": "2026-12-27T21:27:35.199Z",
-      "result": null,
+      "result": "Over",
       "latestComparableQuote": {
         "odds": 2.92,
         "quotedAt": "2026-12-30T12:53:13.139Z",
@@ -4281,7 +4281,7 @@
       "bookmakerUpdatedAt": "2026-12-27T21:27:32Z",
       "eventId": "614e16c3fea8e90c03ccb61f5f66eea7",
       "selectedAt": "2026-12-27T21:27:35.199Z",
-      "result": null,
+      "result": "A",
       "latestComparableQuote": {
         "odds": 3.58,
         "quotedAt": "2026-12-30T12:53:13.139Z",
@@ -4310,8 +4310,8 @@
       "result": null,
       "latestComparableQuote": {
         "odds": 4.67,
-        "quotedAt": "2026-12-30T12:53:13.139Z",
-        "bookmakerUpdatedAt": "2026-12-30T12:52:25Z"
+        "quotedAt": "2026-12-30T22:47:03.076Z",
+        "bookmakerUpdatedAt": "2026-12-30T22:46:08Z"
       }
     },
     {
@@ -4333,7 +4333,12 @@
       "bookmakerUpdatedAt": "2026-12-30T12:52:25Z",
       "eventId": "463e4b62d1ce56e5db8c960ad4543782",
       "selectedAt": "2026-12-30T12:53:13.574Z",
-      "result": null
+      "result": null,
+      "latestComparableQuote": {
+        "odds": 2.6,
+        "quotedAt": "2026-12-30T22:47:03.076Z",
+        "bookmakerUpdatedAt": "2026-12-30T22:46:08Z"
+      }
     },
     {
       "id": "558473",
@@ -4354,6 +4359,74 @@
       "bookmakerUpdatedAt": "2026-12-30T12:52:00Z",
       "eventId": "af77ba575e7ab544baf7f063b89d1d3c",
       "selectedAt": "2026-12-30T12:53:13.574Z",
+      "result": null,
+      "latestComparableQuote": {
+        "odds": 2.72,
+        "quotedAt": "2026-12-30T22:47:03.076Z",
+        "bookmakerUpdatedAt": "2026-12-30T22:46:38Z"
+      }
+    },
+    {
+      "id": "564807",
+      "league": "La Liga · API",
+      "home": "Rayo Vallecano de Madrid",
+      "away": "Club Atlético de Madrid",
+      "kickoffUtc": "2027-01-02T13:00:00Z",
+      "day": "2027-01-02",
+      "market": "h2h",
+      "pick": "H",
+      "label": "1",
+      "odds": 4.85,
+      "probability": 0.3343032355610665,
+      "ev": 0.6213706924711724,
+      "predictedAt": "2026-12-19T20:17:51.500Z",
+      "quotedAt": "2026-12-30T22:47:03.076Z",
+      "bookmaker": "betsson",
+      "bookmakerUpdatedAt": "2026-12-30T22:46:02Z",
+      "eventId": "ff08e916069f446df13d7d0f27d89022",
+      "selectedAt": "2026-12-30T22:47:03.643Z",
+      "result": null
+    },
+    {
+      "id": "560727",
+      "league": "Premier League · API",
+      "home": "Liverpool FC",
+      "away": "Coventry City FC",
+      "kickoffUtc": "2027-01-02T15:00:00Z",
+      "day": "2027-01-02",
+      "market": "goals",
+      "pick": "Under",
+      "label": "Manj 2,5",
+      "odds": 3.32,
+      "probability": 0.4778252334482127,
+      "ev": 0.5863797750480662,
+      "predictedAt": "2026-12-19T20:17:51.500Z",
+      "quotedAt": "2026-12-30T22:47:03.076Z",
+      "bookmaker": "betsson",
+      "bookmakerUpdatedAt": "2026-12-30T22:46:08Z",
+      "eventId": "0adfaae378e6b3c226a470a9b771409e",
+      "selectedAt": "2026-12-30T22:47:03.643Z",
+      "result": null
+    },
+    {
+      "id": "558471",
+      "league": "Serie A · API",
+      "home": "AS Roma",
+      "away": "Frosinone Calcio",
+      "kickoffUtc": "2027-01-02T17:00:00Z",
+      "day": "2027-01-02",
+      "market": "goals",
+      "pick": "Under",
+      "label": "Manj 2,5",
+      "odds": 4.48,
+      "probability": 0.34891652868280176,
+      "ev": 0.5631460484989521,
+      "predictedAt": "2026-12-19T20:17:51.500Z",
+      "quotedAt": "2026-12-30T22:47:03.076Z",
+      "bookmaker": "betsson",
+      "bookmakerUpdatedAt": "2026-12-30T22:46:38Z",
+      "eventId": "548e3a827dcbe0ca258fc8b87c6cf651",
+      "selectedAt": "2026-12-30T22:47:03.643Z",
       "result": null
     }
   ]
