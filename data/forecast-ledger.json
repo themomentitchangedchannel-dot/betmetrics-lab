@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T13:42:54.641Z",
+  "generatedAt": "2027-01-01T22:46:09.536Z",
   "records": [
     {
       "id": 560593,
@@ -40753,18 +40753,18 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:36Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:47Z",
         "eventId": "463e4b62d1ce56e5db8c960ad4543782",
         "odds": [
-          1.8,
-          3.99,
-          4.08
+          1.73,
+          4.1,
+          4.33
         ],
         "ev": [
-          -0.017819802456835787,
-          -0.06467492981072986,
-          -0.10269774259463627
+          -0.056015699027958776,
+          -0.03888902562004837,
+          -0.04771598662617038
         ],
         "pick": null,
         "rule": "v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -40772,17 +40772,17 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:36Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:47Z",
         "eventId": "463e4b62d1ce56e5db8c960ad4543782",
         "point": 2.5,
         "odds": [
-          1.54,
-          2.51
+          1.51,
+          2.6
         ],
         "ev": [
-          -0.18612461190338214,
-          0.18348881550486307
+          -0.2019793272559136,
+          0.22592466944726852
         ],
         "pick": "Under",
         "rule": "goals-v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -40869,18 +40869,18 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:36Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:47Z",
         "eventId": "65fb374c9824e5fc73c075002d5bf2d9",
         "odds": [
-          1.58,
-          4.27,
-          5.42
+          1.53,
+          4.37,
+          5.87
         ],
         "ev": [
-          -0.05521874228671886,
-          -0.07198885218544371,
-          0.0010976158085134191
+          -0.08511688335359491,
+          -0.05025557003521974,
+          0.08421457653062259
         ],
         "pick": null,
         "rule": "v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -40888,8 +40888,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:36Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:47Z",
         "eventId": "65fb374c9824e5fc73c075002d5bf2d9",
         "point": 2.5,
         "odds": [
@@ -40985,18 +40985,18 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:36Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:47Z",
         "eventId": "b8a1f873d3951ef7d81eac51e422e5e3",
         "odds": [
-          1.15,
-          7.99,
-          18.34
+          1.14,
+          8.25,
+          19.66
         ],
         "ev": [
-          -0.11875894074596194,
-          0.1704457637072121,
-          0.5995156765702685
+          -0.12642190647860585,
+          0.2085328598979348,
+          0.7146389422776163
         ],
         "pick": null,
         "rule": "v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -41004,17 +41004,17 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:36Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:47Z",
         "eventId": "b8a1f873d3951ef7d81eac51e422e5e3",
         "point": 2.5,
         "odds": [
-          1.43,
-          2.87
+          1.42,
+          2.92
         ],
         "ev": [
-          -0.06632369275574168,
-          -0.0038818194342806756
+          -0.07285289770150571,
+          0.013472155836899091
         ],
         "pick": null,
         "rule": "goals-v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -41101,18 +41101,18 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:36Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:47Z",
         "eventId": "ffc65ae8ead9100f9beb4b2f1733b70f",
         "odds": [
-          2.02,
-          3.24,
-          4.02
+          1.99,
+          3.19,
+          4.22
         ],
         "ev": [
-          -0.3177146656298351,
-          -0.05843903782898763,
-          0.4939515859433421
+          -0.3278476161402831,
+          -0.07296929959088605,
+          0.568277535492762
         ],
         "pick": "A",
         "rule": "v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -41120,17 +41120,17 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:36Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:47Z",
         "eventId": "ffc65ae8ead9100f9beb4b2f1733b70f",
         "point": 2.5,
         "odds": [
-          2.29,
-          1.64
+          2.45,
+          1.56
         ],
         "ev": [
-          -0.13217656854359283,
-          0.018501996686241196
+          -0.07154261700078701,
+          -0.031181027542355966
         ],
         "pick": null,
         "rule": "goals-v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -41217,18 +41217,18 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:36Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:47Z",
         "eventId": "0adfaae378e6b3c226a470a9b771409e",
         "odds": [
-          1.22,
-          6.85,
-          11.99
+          1.21,
+          7.03,
+          12.45
         ],
         "ev": [
-          -0.2045897071354813,
-          0.4167827294619646,
-          0.6929251072841998
+          -0.2111094636343709,
+          0.4540120566595054,
+          0.7578746943860122
         ],
         "pick": null,
         "rule": "v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -41236,17 +41236,17 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:36Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:47Z",
         "eventId": "0adfaae378e6b3c226a470a9b771409e",
         "point": 2.5,
         "odds": [
-          1.34,
-          3.32
+          1.33,
+          3.37
         ],
         "ev": [
-          -0.30028581282060496,
-          0.5863797750480662
+          -0.3055075604861228,
+          0.6102710367204769
         ],
         "pick": "Under",
         "rule": "goals-v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -41333,18 +41333,18 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:36Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:47Z",
         "eventId": "cada5c8a52a62c6c13d3afe23ca1b4c5",
         "odds": [
-          1.92,
-          3.42,
-          4.2
+          1.88,
+          3.48,
+          4.32
         ],
         "ev": [
-          -0.247870836024204,
-          0.05784055744268568,
-          0.25561501483824434
+          -0.26354019360703307,
+          0.07639916371361011,
+          0.29148972954790864
         ],
         "pick": "A",
         "rule": "v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -41352,8 +41352,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:36Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:47Z",
         "eventId": "cada5c8a52a62c6c13d3afe23ca1b4c5",
         "point": 2.5,
         "odds": [
@@ -41449,18 +41449,18 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:36Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:47Z",
         "eventId": "abc1f8407d11fdad443f46c5e26ae3ed",
         "odds": [
-          2.24,
+          2.21,
           3.61,
-          3.04
+          3.09
         ],
         "ev": [
-          -0.07242787678275842,
+          -0.08485071771870378,
           -0.059391043753890926,
-          -0.010939634137415721
+          0.00532780609058725
         ],
         "pick": null,
         "rule": "v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -41468,8 +41468,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:36Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:47Z",
         "eventId": "abc1f8407d11fdad443f46c5e26ae3ed",
         "point": 2.5,
         "odds": [
@@ -41565,27 +41565,27 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:40:57Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:46:00Z",
         "eventId": "ff08e916069f446df13d7d0f27d89022",
         "odds": [
-          4.8,
-          3.95,
-          1.68
+          5.05,
+          4.05,
+          1.62
         ],
         "ev": [
-          0.6046555306931192,
-          0.07886113742323353,
-          -0.340486830899815
+          0.6882313395833857,
+          0.10617407761116349,
+          -0.364040872653393
         ],
-        "pick": "H",
+        "pick": "D",
         "rule": "v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
       },
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:40:57Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:46:00Z",
         "eventId": "ff08e916069f446df13d7d0f27d89022",
         "point": 2.5,
         "odds": [
@@ -41681,8 +41681,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:40:57Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:46:00Z",
         "eventId": "c2478bdbc2c0590f4acf60d1cc4c0f04",
         "odds": [
           2.65,
@@ -41700,8 +41700,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:40:57Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:46:00Z",
         "eventId": "c2478bdbc2c0590f4acf60d1cc4c0f04",
         "point": 2.5,
         "odds": [
@@ -41877,18 +41877,18 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "af77ba575e7ab544baf7f063b89d1d3c",
         "odds": [
-          2.68,
+          2.72,
           2.98,
-          2.9
+          2.88
         ],
         "ev": [
-          0.06732075786767999,
+          0.08325091843286936,
           -0.08885201734425374,
-          -0.14162427510429598
+          -0.14754410768978354
         ],
         "pick": "H",
         "rule": "v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -41896,8 +41896,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "af77ba575e7ab544baf7f063b89d1d3c",
         "point": 2.5,
         "odds": [
@@ -41993,8 +41993,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "cfbcaad691a9bb0dd489b71b3e36af54",
         "odds": [
           2.3,
@@ -42012,8 +42012,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "cfbcaad691a9bb0dd489b71b3e36af54",
         "point": 2.5,
         "odds": [
@@ -42109,18 +42109,18 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "19cd4e77eb4b0ccc0a46af26273d2cc6",
         "odds": [
-          3.7,
-          3.85,
-          1.9
+          3.45,
+          3.8,
+          2.02
         ],
         "ev": [
-          -0.13315010481707712,
-          0.10483161697658883,
-          -0.09038071257342939
+          -0.19172104368078813,
+          0.09048315441845123,
+          -0.03293107336754064
         ],
         "pick": "D",
         "rule": "v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -42128,8 +42128,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "19cd4e77eb4b0ccc0a46af26273d2cc6",
         "point": 2.5,
         "odds": [
@@ -42225,18 +42225,18 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "548e3a827dcbe0ca258fc8b87c6cf651",
         "odds": [
           1.42,
-          5.35,
-          6.1
+          5.55,
+          5.95
         ],
         "ev": [
           0.033077931019010354,
-          -0.13274012129267843,
-          -0.3267083517399272
+          -0.10031919124754496,
+          -0.34326470374632245
         ],
         "pick": null,
         "rule": "v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -42244,19 +42244,19 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "548e3a827dcbe0ca258fc8b87c6cf651",
         "point": 2.5,
         "odds": [
-          1.21,
-          4.48
+          1.17,
+          5.14
         ],
         "ev": [
-          -0.2121889997061902,
-          0.5631460484989521
+          -0.23823233855887815,
+          0.793430957429601
         ],
-        "pick": "Under",
+        "pick": null,
         "rule": "goals-v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
       }
     },
@@ -42341,18 +42341,18 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "c56867f3f674ea9250a42bfb53903091",
         "odds": [
-          4.35,
+          4.2,
           3.75,
-          1.8
+          1.82
         ],
         "ev": [
-          0.24530084863930668,
+          0.20235944006553752,
           -0.021003642950368384,
-          -0.18521515426905366
+          -0.17616198931648752
         ],
         "pick": "H",
         "rule": "v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -42360,8 +42360,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "c56867f3f674ea9250a42bfb53903091",
         "point": 2.5,
         "odds": [
@@ -42457,8 +42457,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:36Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:47Z",
         "eventId": "6776264263d5e568f589adf3611aea7b",
         "odds": [
           1.77,
@@ -42476,8 +42476,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:36Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:47Z",
         "eventId": "6776264263d5e568f589adf3611aea7b",
         "point": 2.5,
         "odds": [
@@ -42573,18 +42573,18 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:36Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:47Z",
         "eventId": "71ae98755d91051c7f0644ef3f811520",
         "odds": [
-          1.66,
-          4.17,
-          4.79
+          1.69,
+          4.07,
+          4.63
         ],
         "ev": [
-          -0.04101686500610302,
-          -0.057135181925938805,
-          -0.06023722916741603
+          -0.02368584449416511,
+          -0.0797458490260361,
+          -0.09162805241025807
         ],
         "pick": null,
         "rule": "v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -42592,8 +42592,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:36Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:47Z",
         "eventId": "71ae98755d91051c7f0644ef3f811520",
         "point": 2.5,
         "odds": [
@@ -42689,8 +42689,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:40:57Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:46:00Z",
         "eventId": "53155e04237a95a51fdf43b877839d10",
         "odds": [
           1.88,
@@ -42708,8 +42708,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:40:57Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:46:00Z",
         "eventId": "53155e04237a95a51fdf43b877839d10",
         "point": 2.5,
         "odds": [
@@ -42805,17 +42805,17 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:40:57Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:46:00Z",
         "eventId": "fc024ad509a94c943ee4a8f95afbd47a",
         "odds": [
-          1.07,
-          11,
+          1.06,
+          12,
           31
         ],
         "ev": [
-          -0.19017595725461556,
-          0.8668460039967507,
+          -0.197744406252236,
+          1.0365592770873646,
           1.2766966415676881
         ],
         "pick": null,
@@ -42824,17 +42824,17 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:40:57Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:46:00Z",
         "eventId": "fc024ad509a94c943ee4a8f95afbd47a",
         "point": 2.5,
         "odds": [
-          1.32,
-          3.45
+          1.31,
+          3.51
         ],
         "ev": [
-          -0.3448765905497061,
-          0.7377456343912774
+          -0.34983964668190526,
+          0.767967297598082
         ],
         "pick": "Under",
         "rule": "goals-v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -42921,16 +42921,16 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:40:57Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:46:00Z",
         "eventId": "b5903f892ee330960d3215c42390d6af",
         "odds": [
-          4.35,
+          4.3,
           4.2,
           1.7
         ],
         "ev": [
-          0.9002279989593329,
+          0.8783862978218693,
           -0.06808139443202177,
           -0.41982298854651534
         ],
@@ -42940,17 +42940,17 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:40:57Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:46:00Z",
         "eventId": "b5903f892ee330960d3215c42390d6af",
         "point": 2.5,
         "odds": [
-          1.45,
-          2.79
+          1.42,
+          2.91
         ],
         "ev": [
-          -0.01932008032291177,
-          -0.09696343165453525
+          -0.03961000969554118,
+          -0.0581231491450529
         ],
         "pick": null,
         "rule": "goals-v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -43037,16 +43037,16 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:40:57Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:46:00Z",
         "eventId": "b8be5d6fc3274b3e4ab7f0d8b405a186",
         "odds": [
-          2.45,
+          2.48,
           3.5,
           2.72
         ],
         "ev": [
-          -0.2293116778226979,
+          -0.21987467795930238,
           -0.20103927655988585,
           0.2434720596929636
         ],
@@ -43056,17 +43056,17 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:40:57Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:46:00Z",
         "eventId": "b8be5d6fc3274b3e4ab7f0d8b405a186",
         "point": 2.5,
         "odds": [
-          1.73,
-          2.13
+          1.76,
+          2.09
         ],
         "ev": [
-          0.09608316411250062,
-          -0.21951279743330998
+          0.11509038661156135,
+          -0.23416983410122916
         ],
         "pick": "Over",
         "rule": "goals-v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -43193,17 +43193,17 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "4a44ba4af189b53114dec27d2732e98e",
         "odds": [
-          1.21,
-          7.2,
+          1.22,
+          7.1,
           11.5
         ],
         "ev": [
-          -0.09976140485112961,
-          0.08437104311255994,
+          -0.09232141646146952,
+          0.06931033418044108,
           0.2120318246972288
         ],
         "pick": null,
@@ -43212,19 +43212,19 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "4a44ba4af189b53114dec27d2732e98e",
         "point": 2.5,
         "odds": [
           1.32,
-          3.45
+          3.42
         ],
         "ev": [
           -0.08234334558417289,
-          0.05157919868590666
+          0.04243503174081176
         ],
-        "pick": "Under",
+        "pick": null,
         "rule": "goals-v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
       }
     },
@@ -43309,8 +43309,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "59cacc326bd8d731bcd2319bd9a58cd2",
         "odds": [
           3.4,
@@ -43328,8 +43328,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "59cacc326bd8d731bcd2319bd9a58cd2",
         "point": 2.5,
         "odds": [
@@ -43425,17 +43425,17 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "e38c9cf0c412a729c225fa2b844f4ee4",
         "odds": [
           1.23,
-          6.4,
+          6.3,
           12
         ],
         "ev": [
           -0.19430448963848646,
-          0.43117073950604,
+          0.40880869670125786,
           0.45611085989921474
         ],
         "pick": null,
@@ -43444,17 +43444,17 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "e38c9cf0c412a729c225fa2b844f4ee4",
         "point": 2.5,
         "odds": [
-          1.47,
-          2.71
+          1.48,
+          2.69
         ],
         "ev": [
-          -0.38198346118114235,
-          0.570663387619657
+          -0.3777792670395175,
+          0.5590717759029067
         ],
         "pick": "Under",
         "rule": "goals-v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -43541,18 +43541,18 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "a4b6f876d00cf267fe28f4bca33b3f4e",
         "odds": [
-          7.8,
-          4.85,
-          1.39
+          7.5,
+          4.75,
+          1.41
         ],
         "ev": [
-          0.5200361777607283,
-          0.31550396126424785,
-          -0.2578989648533154
+          0.46157324784685416,
+          0.28838016824849033,
+          -0.247221252117392
         ],
         "pick": "D",
         "rule": "v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -43560,8 +43560,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "a4b6f876d00cf267fe28f4bca33b3f4e",
         "point": 2.5,
         "odds": [
@@ -43657,8 +43657,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "b55726d50de69aed81b7f557d280e5fe",
         "odds": [
           4,
@@ -43676,8 +43676,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "b55726d50de69aed81b7f557d280e5fe",
         "point": 2.5,
         "odds": [
@@ -43773,8 +43773,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:40:57Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:46:00Z",
         "eventId": "efabfbb5bd7d70d3ca419c19f0080f97",
         "odds": [
           1.65,
@@ -43792,8 +43792,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:40:57Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:46:00Z",
         "eventId": "efabfbb5bd7d70d3ca419c19f0080f97",
         "point": 2.5,
         "odds": [
@@ -43889,8 +43889,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:36Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:47Z",
         "eventId": "c2b760b9a197194db1ae104034a63e8f",
         "odds": [
           1.53,
@@ -43908,8 +43908,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:36Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:47Z",
         "eventId": "c2b760b9a197194db1ae104034a63e8f",
         "point": 2.5,
         "odds": [
@@ -44005,18 +44005,18 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:36Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:47Z",
         "eventId": "5c4b83fbb411571b645096c98ebeffb2",
         "odds": [
           1.7,
-          4.12,
-          4.55
+          4.08,
+          4.6
         ],
         "ev": [
           0.015455095589882006,
-          -0.15513899490525607,
-          -0.10087394293771768
+          -0.16334152893530218,
+          -0.09099343681615413
         ],
         "pick": null,
         "rule": "v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -44024,8 +44024,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:36Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:47Z",
         "eventId": "5c4b83fbb411571b645096c98ebeffb2",
         "point": 2.5,
         "odds": [
@@ -44121,8 +44121,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:36Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:47Z",
         "eventId": "75c97460d6ed0fafc38f640b2cee35ff",
         "odds": [
           1.56,
@@ -44140,8 +44140,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:36Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:47Z",
         "eventId": "75c97460d6ed0fafc38f640b2cee35ff",
         "point": 2.5,
         "odds": [
@@ -44237,18 +44237,18 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:36Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:47Z",
         "eventId": "288275191e73a3da4fd9b53a3f0275d8",
         "odds": [
-          2.8,
-          3.47,
-          2.46
+          3.05,
+          3.57,
+          2.25
         ],
         "ev": [
-          -0.06824790344739984,
-          -0.1563793388461977,
-          0.04331809791892782
+          0.014944248030510865,
+          -0.13206750423081437,
+          -0.04574564214732213
         ],
         "pick": null,
         "rule": "v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -44256,8 +44256,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:36Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:47Z",
         "eventId": "288275191e73a3da4fd9b53a3f0275d8",
         "point": 2.5,
         "odds": [
@@ -44353,36 +44353,36 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:36Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:47Z",
         "eventId": "33c6284a1177c7cbc60698777868259e",
         "odds": [
-          4.96,
-          4.06,
-          1.65
+          5.13,
+          4.12,
+          1.63
         ],
         "ev": [
-          0.7170230779004152,
-          0.06641674330899217,
-          -0.3545830797163354
+          0.7758726591994214,
+          0.08217659665838628,
+          -0.36240631511371313
         ],
-        "pick": "H",
+        "pick": "D",
         "rule": "v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
       },
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:36Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:47Z",
         "eventId": "33c6284a1177c7cbc60698777868259e",
         "point": 2.5,
         "odds": [
-          1.69,
-          2.19
+          1.71,
+          2.16
         ],
         "ev": [
-          -0.1797701902996547,
-          0.12709864896819156
+          -0.17006332864639617,
+          0.11165894144807931
         ],
         "pick": "Under",
         "rule": "goals-v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -44469,8 +44469,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "b124ae60cde9ff40726f7eba2d907def",
         "odds": [
           2.38,
@@ -44488,8 +44488,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "b124ae60cde9ff40726f7eba2d907def",
         "point": 2.5,
         "odds": [
@@ -44585,8 +44585,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "50a4b42d2076075a7c8685b5faa5409d",
         "odds": [
           6.1,
@@ -44604,8 +44604,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "50a4b42d2076075a7c8685b5faa5409d",
         "point": 2.5,
         "odds": [
@@ -44701,8 +44701,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "2b207bc77eba283e25b2bb032cefe72c",
         "odds": [
           1.72,
@@ -44720,8 +44720,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "2b207bc77eba283e25b2bb032cefe72c",
         "point": 2.5,
         "odds": [
@@ -44817,8 +44817,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "4884d49402c0dbdbce082a080b94d2eb",
         "odds": [
           1.49,
@@ -44836,8 +44836,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "4884d49402c0dbdbce082a080b94d2eb",
         "point": 2.5,
         "odds": [
@@ -44933,17 +44933,17 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:36Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:47Z",
         "eventId": "5ea1a696daf105b2a55068a330054ce8",
         "odds": [
-          3.4,
-          3.57,
+          3.44,
+          3.53,
           2.09
         ],
         "ev": [
-          0.32448237104481725,
-          -0.0360235049816221,
+          0.34006451658652104,
+          -0.046824362068662695,
           -0.2885118873518938
         ],
         "pick": "H",
@@ -44952,17 +44952,17 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:36Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:47Z",
         "eventId": "5ea1a696daf105b2a55068a330054ce8",
         "point": 2.5,
         "odds": [
-          1.8,
-          2.03
+          1.83,
+          2
         ],
         "ev": [
-          -0.18187478497964327,
-          0.10733656306037531
+          -0.168239364729304,
+          0.09097198331071477
         ],
         "pick": "Under",
         "rule": "goals-v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -45049,17 +45049,17 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:36Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:47Z",
         "eventId": "30d689f0caf857d602baf1e665ce1163",
         "odds": [
-          4.26,
-          3.84,
+          4.21,
+          3.89,
           1.79
         ],
         "ev": [
-          0.11479868780130253,
-          -0.12725756239286024,
+          0.10171419616044242,
+          -0.11589372856985058,
           -0.08525005160654564
         ],
         "pick": "H",
@@ -45068,8 +45068,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:36Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:47Z",
         "eventId": "30d689f0caf857d602baf1e665ce1163",
         "point": 2.5,
         "odds": [
@@ -45165,8 +45165,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:36Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:47Z",
         "eventId": "b26692ad46335f7642e4b2f472207ab9",
         "odds": [
           2.17,
@@ -45184,8 +45184,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:36Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:47Z",
         "eventId": "b26692ad46335f7642e4b2f472207ab9",
         "point": 2.5,
         "odds": [
@@ -45281,8 +45281,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:36Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:47Z",
         "eventId": "81ef702a63079e4c43f7d5946bc4efb7",
         "odds": [
           3.24,
@@ -45300,8 +45300,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:36Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:47Z",
         "eventId": "81ef702a63079e4c43f7d5946bc4efb7",
         "point": 2.5,
         "odds": [
@@ -45397,8 +45397,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "08cff1d61a4e243b19aa2953d8cae7d2",
         "odds": [
           2.32,
@@ -45416,8 +45416,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "08cff1d61a4e243b19aa2953d8cae7d2",
         "point": 2.5,
         "odds": [
@@ -45513,8 +45513,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "739cf9c3fce5b48862ad154d767353af",
         "odds": [
           2,
@@ -45532,8 +45532,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "739cf9c3fce5b48862ad154d767353af",
         "point": 2.5,
         "odds": [
@@ -45629,8 +45629,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "c00bd8b761b9d8a27296d16bf9e20571",
         "odds": [
           3.1,
@@ -45648,8 +45648,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "c00bd8b761b9d8a27296d16bf9e20571",
         "point": 2.5,
         "odds": [
@@ -45745,17 +45745,17 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "7310b32b178552e3140f1a223f4cc683",
         "odds": [
-          2.62,
-          3.6,
+          2.65,
+          3.55,
           2.52
         ],
         "ev": [
-          -0.26413839929980176,
-          -0.22204997335253462,
+          -0.2557125031085782,
+          -0.23285483483374947,
           0.2676597012839883
         ],
         "pick": "A",
@@ -45764,17 +45764,17 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "7310b32b178552e3140f1a223f4cc683",
         "point": 2.5,
         "odds": [
-          1.55,
-          2.48
+          1.56,
+          2.47
         ],
         "ev": [
-          0.042625054694733544,
-          -0.1882000875115737
+          0.04935166795082857,
+          -0.19147347425547856
         ],
         "pick": null,
         "rule": "goals-v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -45861,8 +45861,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:36Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:47Z",
         "eventId": "78e49eb1ce1717190332ff4e7c3292dd",
         "odds": [
           2.05,
@@ -45880,8 +45880,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:36Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:47Z",
         "eventId": "78e49eb1ce1717190332ff4e7c3292dd",
         "point": 2.5,
         "odds": [
@@ -45977,8 +45977,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "b742c95cedca6239c2bef06a7f07c182",
         "odds": [
           2.25,
@@ -45996,8 +45996,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "b742c95cedca6239c2bef06a7f07c182",
         "point": 2.5,
         "odds": [
@@ -46093,8 +46093,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "1c1e591f0ac6bf2c661abd7b9fc1de5f",
         "odds": [
           1.38,
@@ -46112,8 +46112,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:41:01Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:45:51Z",
         "eventId": "1c1e591f0ac6bf2c661abd7b9fc1de5f",
         "point": 2.5,
         "odds": [
@@ -46209,18 +46209,18 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:40:57Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:46:00Z",
         "eventId": "291ea6f31719303791854ea42c92d209",
         "odds": [
-          2.32,
-          3.15,
-          3.2
+          2.62,
+          3,
+          2.92
         ],
         "ev": [
-          0.1438403404125983,
-          -0.07635306804166087,
-          -0.3160188087325807
+          0.2917507292590551,
+          -0.12033625527777225,
+          -0.37586716296848
         ],
         "pick": "H",
         "rule": "v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
@@ -46228,19 +46228,19 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:40:57Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:46:00Z",
         "eventId": "291ea6f31719303791854ea42c92d209",
         "point": 2.5,
         "odds": [
-          2.36,
-          1.6
+          2.54,
+          1.53
         ],
         "ev": [
-          -0.2384478490842803,
-          0.08369345700629172
+          -0.18036336299748812,
+          0.03628186826226654
         ],
-        "pick": "Under",
+        "pick": null,
         "rule": "goals-v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
       }
     },
@@ -46365,8 +46365,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:40:57Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:46:00Z",
         "eventId": "98c3bd8bef4469088ab47961134d01eb",
         "odds": [
           1.19,
@@ -46384,8 +46384,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:40:57Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:46:00Z",
         "eventId": "98c3bd8bef4469088ab47961134d01eb",
         "point": 2.5,
         "odds": [
@@ -46521,8 +46521,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:40:57Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:46:00Z",
         "eventId": "a7c6fe3787f7818dd6c62f6d24af3459",
         "odds": [
           1.05,
@@ -46540,8 +46540,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:40:57Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:46:00Z",
         "eventId": "a7c6fe3787f7818dd6c62f6d24af3459",
         "point": 2.5,
         "odds": [
@@ -47117,8 +47117,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:40:57Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:46:00Z",
         "eventId": "db0c21acf1542e4430fc7186b31f40c7",
         "odds": [
           1.62,
@@ -47136,8 +47136,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:40:57Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:46:00Z",
         "eventId": "db0c21acf1542e4430fc7186b31f40c7",
         "point": 2.5,
         "odds": [
@@ -47233,8 +47233,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:40:57Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:46:00Z",
         "eventId": "cb14a508b51ad0cb8f7682f416f6ad24",
         "odds": [
           1.9,
@@ -47252,8 +47252,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:40:57Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:46:00Z",
         "eventId": "cb14a508b51ad0cb8f7682f416f6ad24",
         "point": 2.5,
         "odds": [
@@ -47349,8 +47349,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:40:57Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:46:00Z",
         "eventId": "3edf65a55f7a358dd855abb76432f166",
         "odds": [
           10.5,
@@ -47368,8 +47368,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:40:57Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:46:00Z",
         "eventId": "3edf65a55f7a358dd855abb76432f166",
         "point": 2.5,
         "odds": [
@@ -47705,8 +47705,8 @@
         "bookmaker": "betsson",
         "bookmakerTitle": "Betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:40:57Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:46:00Z",
         "eventId": "4a078ace19918987eefe21d178202931",
         "odds": [
           1.88,
@@ -47724,8 +47724,8 @@
       "latestTotals25Snapshot": {
         "bookmaker": "betsson",
         "source": "The Odds API",
-        "quotedAt": "2027-01-01T13:42:55.074Z",
-        "bookmakerUpdatedAt": "2027-01-01T13:40:57Z",
+        "quotedAt": "2027-01-01T22:46:10.183Z",
+        "bookmakerUpdatedAt": "2027-01-01T22:46:00Z",
         "eventId": "4a078ace19918987eefe21d178202931",
         "point": 2.5,
         "odds": [
@@ -48177,6 +48177,166 @@
           0.42080242715889227,
           0.2844756924817674,
           0.2947218803593403
+        ]
+      }
+    },
+    {
+      "id": 564822,
+      "league": "La Liga · API",
+      "fixtureStatus": "TIMED",
+      "kickoffUtc": "2027-01-15T20:00:00Z",
+      "home": "Levante UD",
+      "away": "RCD Espanyol de Barcelona",
+      "predictedAt": "2027-01-01T22:46:09.536Z",
+      "probs": [
+        0.35399681372012143,
+        0.23746853111448252,
+        0.4085346551653961
+      ],
+      "baseline": [
+        0.4673913043478261,
+        0.2463768115942029,
+        0.286231884057971
+      ],
+      "trainingMatches": 552,
+      "result": null,
+      "goalsForecast": {
+        "model": "independent-poisson-goals-v1",
+        "predictedAt": "2027-01-01T22:46:09.536Z",
+        "expectedHome": 1.493220373216407,
+        "expectedAway": 1.6193620692551558,
+        "probs": {
+          "over25": 0.6015543800712098,
+          "btts": 0.6218129006382728
+        }
+      },
+      "challenger": {
+        "model": "recency-v2",
+        "predictedAt": "2027-01-01T22:46:09.536Z",
+        "probs": [
+          0.3693503028101431,
+          0.23687683197760967,
+          0.3937728652122472
+        ]
+      }
+    },
+    {
+      "id": 558440,
+      "league": "Serie A · API",
+      "fixtureStatus": "TIMED",
+      "kickoffUtc": "2027-01-15T17:30:00Z",
+      "home": "Parma Calcio 1913",
+      "away": "FC Internazionale Milano",
+      "predictedAt": "2027-01-01T22:46:09.536Z",
+      "probs": [
+        0.13312947203860653,
+        0.18474307709850665,
+        0.6821274508628868
+      ],
+      "baseline": [
+        0.4111111111111111,
+        0.24074074074074073,
+        0.34814814814814815
+      ],
+      "trainingMatches": 540,
+      "result": null,
+      "goalsForecast": {
+        "model": "independent-poisson-goals-v1",
+        "predictedAt": "2027-01-01T22:46:09.536Z",
+        "expectedHome": 0.8774288029163433,
+        "expectedAway": 2.2386287992027896,
+        "probs": {
+          "over25": 0.6023027894532997,
+          "btts": 0.5218762441159193
+        }
+      },
+      "challenger": {
+        "model": "recency-v2",
+        "predictedAt": "2027-01-01T22:46:09.536Z",
+        "probs": [
+          0.18751488376479883,
+          0.19886271977423495,
+          0.6136223964609663
+        ]
+      }
+    },
+    {
+      "id": 558448,
+      "league": "Serie A · API",
+      "fixtureStatus": "TIMED",
+      "kickoffUtc": "2027-01-15T19:45:00Z",
+      "home": "Atalanta BC",
+      "away": "AS Roma",
+      "predictedAt": "2027-01-01T22:46:09.536Z",
+      "probs": [
+        0.33314357770504766,
+        0.2506533024711853,
+        0.416203119823767
+      ],
+      "baseline": [
+        0.4111111111111111,
+        0.24074074074074073,
+        0.34814814814814815
+      ],
+      "trainingMatches": 540,
+      "result": null,
+      "goalsForecast": {
+        "model": "independent-poisson-goals-v1",
+        "predictedAt": "2027-01-01T22:46:09.536Z",
+        "expectedHome": 1.3172326453225995,
+        "expectedAway": 1.5011510506876726,
+        "probs": {
+          "over25": 0.5349169870919575,
+          "btts": 0.5689533042181611
+        }
+      },
+      "challenger": {
+        "model": "recency-v2",
+        "predictedAt": "2027-01-01T22:46:09.536Z",
+        "probs": [
+          0.32496717256565477,
+          0.22655470139592834,
+          0.4484781260384169
+        ]
+      }
+    },
+    {
+      "id": 565925,
+      "league": "Bundesliga · API",
+      "fixtureStatus": "TIMED",
+      "kickoffUtc": "2027-01-15T19:30:00Z",
+      "home": "VfB Stuttgart",
+      "away": "1. FSV Mainz 05",
+      "predictedAt": "2027-01-01T22:46:09.536Z",
+      "probs": [
+        0.4712048059113658,
+        0.23963303334617875,
+        0.28916216074245543
+      ],
+      "baseline": [
+        0.45601851851851855,
+        0.2361111111111111,
+        0.30787037037037035
+      ],
+      "trainingMatches": 432,
+      "result": null,
+      "goalsForecast": {
+        "model": "independent-poisson-goals-v1",
+        "predictedAt": "2027-01-01T22:46:09.536Z",
+        "expectedHome": 1.6820391940394623,
+        "expectedAway": 1.2684359964543106,
+        "probs": {
+          "over25": 0.5656232290924089,
+          "btts": 0.5850493428685667
+        }
+      },
+      "challenger": {
+        "model": "recency-v2",
+        "predictedAt": "2027-01-01T22:46:09.536Z",
+        "probs": [
+          0.43928308937610283,
+          0.23038211934597122,
+          0.33033479127792603
         ]
       }
     }
