@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T22:46:09.536Z",
+  "generatedAt": "2027-01-02T12:18:01.253Z",
   "records": [
     {
       "id": 560593,
@@ -40559,7 +40559,7 @@
     {
       "id": 560724,
       "league": "Premier League · API",
-      "fixtureStatus": "TIMED",
+      "fixtureStatus": "FINISHED",
       "kickoffUtc": "2027-01-01T20:00:00Z",
       "home": "Leeds United FC",
       "away": "Everton FC",
@@ -40575,7 +40575,7 @@
         0.2943396226415094
       ],
       "trainingMatches": 530,
-      "result": null,
+      "result": "H",
       "goalsForecast": {
         "model": "independent-poisson-goals-v1",
         "predictedAt": "2026-12-18T21:09:47.088Z",
@@ -40670,6 +40670,10 @@
         ],
         "pick": null,
         "rule": "goals-v1: EV >= 5%; odds 1.4–5; highest EV; 1 unit"
+      },
+      "resultGoals": {
+        "home": 3,
+        "away": 1
       }
     },
     {
@@ -41799,7 +41803,7 @@
     {
       "id": 558473,
       "league": "Serie A · API",
-      "fixtureStatus": "TIMED",
+      "fixtureStatus": "IN_PLAY",
       "kickoffUtc": "2027-01-02T11:30:00Z",
       "home": "Cagliari Calcio",
       "away": "Genoa CFC",
